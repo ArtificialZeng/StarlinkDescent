@@ -1,0 +1,387 @@
+{
+  "currentcat.tsv": {
+    "sha256": "cd8444fc0aa9ff29e6e12f26ca82d2ce543e5f52bfbf1ee3439bd43ba673d1dd",
+    "url": "https://planet4589.org/space/gcat/tsv/derived/currentcat.tsv",
+    "updated": "2026 Dec 20 2244:58"
+  },
+  "manifest-2026-11-10.json": {
+    "sha256": "61b93ab4ee6907080c19c26a163377fe7ff68be2fff8d4ff101bf15621c9059b",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-10/manifest-2026-11-10.json"
+  },
+  "satcat-2026-11-10.csv.gz": {
+    "sha256": "4d4284df55afccdb9e483ead7fa675d4975a4bd54a95f72c51da4e4f71d5189c",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-10/satcat-2026-11-10.csv.gz"
+  },
+  "gp-2026-11-10.ndjson.gz": {
+    "sha256": "b9f9196730a4421b2bec8ef01416bd978106087b6b0c670bdfa4c2326f0cd430",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-10/gp-2026-11-10.ndjson.gz"
+  },
+  "manifest-2026-11-11.json": {
+    "sha256": "5245feec8dbd951038642efd9f914bba7177506049715c6e00a361865cb6d170",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-11/manifest-2026-11-11.json"
+  },
+  "satcat-2026-11-11.csv.gz": {
+    "sha256": "1ef0d5c981c99e31eecc5adbe17259c4ff0c46087bd327337de28bc6dc058b6a",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-11/satcat-2026-11-11.csv.gz"
+  },
+  "manifest-2026-11-12.json": {
+    "sha256": "62733d2caeba8ffb2da760a9a2d3f4501216807358c914d6881eafc8f21d2a26",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-12/manifest-2026-11-12.json"
+  },
+  "satcat-2026-11-12.csv.gz": {
+    "sha256": "71f0f8db303c532b296a4a9eb4adeeeb486ac43f0d54f9a7140b142a76d5238c",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-12/satcat-2026-11-12.csv.gz"
+  },
+  "manifest-2026-11-13.json": {
+    "sha256": "86a8e17ffe7e5c0aec65517dd7d2364dee557e277c4f01c233c74a6aac6a9714",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-13/manifest-2026-11-13.json"
+  },
+  "satcat-2026-11-13.csv.gz": {
+    "sha256": "72e4beb29c6d3e3ea424aeda534827c0efc3d996e6e7b44754180a4916582115",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-13/satcat-2026-11-13.csv.gz"
+  },
+  "manifest-2026-11-14.json": {
+    "sha256": "fb78ae38dc5db9eaed06770b3098c17c91c9ceded4e23d8cb6797ed5fa38c090",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-14/manifest-2026-11-14.json"
+  },
+  "satcat-2026-11-14.csv.gz": {
+    "sha256": "52787bb8720625de130e35105cd53f58120920e5e21b0ea92e30e08f93dc2da4",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-14/satcat-2026-11-14.csv.gz"
+  },
+  "manifest-2026-11-15.json": {
+    "sha256": "f08da7c6314d2435ff709cf84c4d2feb63deb073c7bdf75f24cb697bec787750",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-15/manifest-2026-11-15.json"
+  },
+  "satcat-2026-11-15.csv.gz": {
+    "sha256": "a04ebd599155d54cae98f09b98d6cc24bb83c66f4fb7a49755cad90de49cdf22",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-15/satcat-2026-11-15.csv.gz"
+  },
+  "manifest-2026-11-16.json": {
+    "sha256": "4d782039fc3beb085d25d6f343fe124f550282378ccfeb7f1935cd0307633310",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-16/manifest-2026-11-16.json"
+  },
+  "satcat-2026-11-16.csv.gz": {
+    "sha256": "4656cfa2d07b96fb11327dc5879396c3912862a77de7539f7de394ebb565bb7b",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-16/satcat-2026-11-16.csv.gz"
+  },
+  "manifest-2026-11-17.json": {
+    "sha256": "463079e8cd79b8436c45c02eecb193f93f8222e5bf1a711d251dab4cbffc9d03",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-17/manifest-2026-11-17.json"
+  },
+  "satcat-2026-11-17.csv.gz": {
+    "sha256": "9b211dd47446caed6fe84f72666f9dfae9c444545a2f26a1e51e91d49d3bbf1e",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-17/satcat-2026-11-17.csv.gz"
+  },
+  "manifest-2026-11-18.json": {
+    "sha256": "5602995a74f926bdd4f5febec51fefa7f8b3f58b29182dd3ae38f80e26477f4e",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-18/manifest-2026-11-18.json"
+  },
+  "satcat-2026-11-18.csv.gz": {
+    "sha256": "d04cac3eed8879250f2535b4b3986c0bbd382a1ba844480163dbc3c3f5e1c5a0",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-18/satcat-2026-11-18.csv.gz"
+  },
+  "manifest-2026-11-19.json": {
+    "sha256": "19a0f1b32608afdd83989b0d1b033e21ed9f23ef8501560af3a54d517ae967ef",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-19/manifest-2026-11-19.json"
+  },
+  "satcat-2026-11-19.csv.gz": {
+    "sha256": "3dae573ec39d1e1e7fe8098334f2ae566e6d8719a03524d6ff4ce42c1b1eb3e1",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-19/satcat-2026-11-19.csv.gz"
+  },
+  "manifest-2026-11-20.json": {
+    "sha256": "3758171826b8a8410f26036abd77713ec6db0674e6a8fa285ba2c50a033992b9",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-20/manifest-2026-11-20.json"
+  },
+  "satcat-2026-11-20.csv.gz": {
+    "sha256": "84158dbb945b45427c3c6a9647b358494d7235c39d0bc5b1a01075a28f24e928",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-20/satcat-2026-11-20.csv.gz"
+  },
+  "manifest-2026-11-21.json": {
+    "sha256": "8062b30a684ebc046fc870ea0a9ce0fe5fc8dd6da68beff02023a1968cfc6a94",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-21/manifest-2026-11-21.json"
+  },
+  "satcat-2026-11-21.csv.gz": {
+    "sha256": "feb820c3af98fcddb6f68e6c8106d0a73cc451d81e79a77cc31f3a5147ec4d51",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-21/satcat-2026-11-21.csv.gz"
+  },
+  "manifest-2026-11-22.json": {
+    "sha256": "770152ee1e5c548384c9bf1d7cb4fbe8f463cffcd573c96aacf32bf64e280273",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-22/manifest-2026-11-22.json"
+  },
+  "satcat-2026-11-22.csv.gz": {
+    "sha256": "3ed53beb3fcb7c1f66489afb8f95aa12bc8fbb06a6f71dd2beaab7c9c7289919",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-22/satcat-2026-11-22.csv.gz"
+  },
+  "manifest-2026-11-23.json": {
+    "sha256": "d9cbc72165633afa276df959962952ba039dd5850b10ee377c5e66a0aaa362aa",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-23/manifest-2026-11-23.json"
+  },
+  "satcat-2026-11-23.csv.gz": {
+    "sha256": "5c33395539d304865d57527f5de33fdec6ef20ac479d6264a29b60df62d7df74",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-23/satcat-2026-11-23.csv.gz"
+  },
+  "manifest-2026-11-24.json": {
+    "sha256": "97e6d383683db34530c6e0c579916d11bb81096f03a834d686f7af01d0bb6109",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-24/manifest-2026-11-24.json"
+  },
+  "satcat-2026-11-24.csv.gz": {
+    "sha256": "7ffbc25979279967dc38c50569f4d567add476fbaf7cc2b54aee8572302e4691",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-24/satcat-2026-11-24.csv.gz"
+  },
+  "manifest-2026-11-25.json": {
+    "sha256": "d65d0ea8331dca40dcad41af23228c81260f186c0111078c9cf422bd47e88600",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-25/manifest-2026-11-25.json"
+  },
+  "satcat-2026-11-25.csv.gz": {
+    "sha256": "308093bcb33d2aa8e7ab5a05838e8283b28dae19d5bb5e55e0ec6ff7e801e9ae",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-25/satcat-2026-11-25.csv.gz"
+  },
+  "manifest-2026-11-26.json": {
+    "sha256": "8691134057e746a0d3ef63634ec4de1ac2d2071c9e6b1cf6a52e2b0e2d1a5589",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-26/manifest-2026-11-26.json"
+  },
+  "satcat-2026-11-26.csv.gz": {
+    "sha256": "8411fdf3bb845bd93942e470dae457fe364cbe4d7f1fd729315f2f1315dbf2a1",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-26/satcat-2026-11-26.csv.gz"
+  },
+  "manifest-2026-11-27.json": {
+    "sha256": "1ca810ca873d7ae9ad6c0a2d584fac9bb649c1b3922038f3c213a2831270ccfc",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-27/manifest-2026-11-27.json"
+  },
+  "satcat-2026-11-27.csv.gz": {
+    "sha256": "caab83fd20e93f90238e38a6be4416aff7b574571b691cc2fe815aa57340db68",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-27/satcat-2026-11-27.csv.gz"
+  },
+  "manifest-2026-11-28.json": {
+    "sha256": "aa3d1965edab4bb014f2c245b487394872ad9347d0efe4ee0606915bf552e5f1",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-28/manifest-2026-11-28.json"
+  },
+  "satcat-2026-11-28.csv.gz": {
+    "sha256": "729a481ba34d4f8f5a01c9750af85edfcd521a1945af701712b86976994e53f3",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-28/satcat-2026-11-28.csv.gz"
+  },
+  "manifest-2026-11-29.json": {
+    "sha256": "2a19b1b92563be5b27696792b77758f969a329e3aa5df5a1153faf2dcf86f413",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-29/manifest-2026-11-29.json"
+  },
+  "satcat-2026-11-29.csv.gz": {
+    "sha256": "c613cf2c2e635b8382cebc2478f8539492d94c9959e40ef4290d125cea8e1f49",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-29/satcat-2026-11-29.csv.gz"
+  },
+  "manifest-2026-11-30.json": {
+    "sha256": "2f453e71baceb46d8fa2b78e1e26a88efc48cfbcba7367af273d6c28b418eb84",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-30/manifest-2026-11-30.json"
+  },
+  "satcat-2026-11-30.csv.gz": {
+    "sha256": "369633a17f3e839885863f769513bc857ea7575d971eb1d39bdfd297c610ff91",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-30/satcat-2026-11-30.csv.gz"
+  },
+  "gp-2026-11-30.ndjson.gz": {
+    "sha256": "b17f14930040305b1c24c263b5168c977a4caa0f31a24f4408c2feec1e94bdf8",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-30/gp-2026-11-30.ndjson.gz"
+  },
+  "manifest-2026-12-01.json": {
+    "sha256": "50f8f65c19241916ba63f9e8b92e05b743787f5d5e5f322b218fa6dd3b10a4bf",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-01/manifest-2026-12-01.json"
+  },
+  "satcat-2026-12-01.csv.gz": {
+    "sha256": "46b600eeeeb0eaaece4699ceaced643cf7ff5dc416bdefb9c6e07aecd9d9faca",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-01/satcat-2026-12-01.csv.gz"
+  },
+  "manifest-2026-12-04.json": {
+    "sha256": "2fcf9c55f09689a13385b2828a6a22fe65636f7929cf28ceb4bd6edb9d0e9a81",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-04/manifest-2026-12-04.json"
+  },
+  "satcat-2026-12-04.csv.gz": {
+    "sha256": "dc9eeb6d3f57100af502c7d42e5bbe74e54b5323e1f7be0946845ee8bd7a9239",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-04/satcat-2026-12-04.csv.gz"
+  },
+  "manifest-2026-12-05.json": {
+    "sha256": "b05f675d477485cc3e8f235545664b28f1f6eb2bc7e4f4e549e8ecb589b0653f",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-05/manifest-2026-12-05.json"
+  },
+  "satcat-2026-12-05.csv.gz": {
+    "sha256": "5f82e299af916f02d3237d0e475864e6f8ce3e6950d41e012aad574843a4e8a8",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-05/satcat-2026-12-05.csv.gz"
+  },
+  "manifest-2026-12-06.json": {
+    "sha256": "4614974ecba227c711269945979b3cefc6722a575ede8de6f9ebb47f70d0f03a",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-06/manifest-2026-12-06.json"
+  },
+  "satcat-2026-12-06.csv.gz": {
+    "sha256": "3c840e4a85f19e394bc64ae51b022bd63b2cab78d0814c82819ad1db58c5ff6a",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-06/satcat-2026-12-06.csv.gz"
+  },
+  "manifest-2026-12-07.json": {
+    "sha256": "6537ed8b0bf67c643383006a0b5273ec0e092d91d2f087376bedadc9e90ad6e0",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-07/manifest-2026-12-07.json"
+  },
+  "satcat-2026-12-07.csv.gz": {
+    "sha256": "46f4f0b312d74fa17670264db12742e46065911ce9926888aeeb4ee5ff91bcaa",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-07/satcat-2026-12-07.csv.gz"
+  },
+  "manifest-2026-12-08.json": {
+    "sha256": "81c483ae3bde3eeeea79e7a18f7f5a87236b2bebc89ba2fc67a6c2c3cea46c37",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-08/manifest-2026-12-08.json"
+  },
+  "satcat-2026-12-08.csv.gz": {
+    "sha256": "29d2417e4f448deebede6cf16906343e88a3481053af2c73cfaff91e236463dd",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-08/satcat-2026-12-08.csv.gz"
+  },
+  "manifest-2026-12-09.json": {
+    "sha256": "1d8a2934d3e768e54275cecc860559c06901f7d737892ea6d1819f8407486f99",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-09/manifest-2026-12-09.json"
+  },
+  "satcat-2026-12-09.csv.gz": {
+    "sha256": "7542ce6b5c9fe5b192e95345538cfb6af2d8a677244a3b6e3c3da77bf3cd7ad5",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-09/satcat-2026-12-09.csv.gz"
+  },
+  "manifest-2026-12-10.json": {
+    "sha256": "d1e85415274b8ad4bb0bb17359db2a87ecf105d1fb902e499eaf58b5a6bf99a3",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-10/manifest-2026-12-10.json"
+  },
+  "satcat-2026-12-10.csv.gz": {
+    "sha256": "5261c4b518b70047e11bd179f6d606cabf3d4c595cb8a9042ead0cf1c97e2833",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-10/satcat-2026-12-10.csv.gz"
+  },
+  "manifest-2026-12-11.json": {
+    "sha256": "31623553eeeffe21f18c465448a0754df072c2438c7262154936f4b0377ebead",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-11/manifest-2026-12-11.json"
+  },
+  "satcat-2026-12-11.csv.gz": {
+    "sha256": "bdb8429a0fd1095947c803bd6cff337667c2f57c62a7a4cb2ae22ff48c242ed7",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-11/satcat-2026-12-11.csv.gz"
+  },
+  "manifest-2026-12-12.json": {
+    "sha256": "f9781b12eca0ee5925b46abed0a62f6c8c66ff7879c889cd67c5242ccc04ca70",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-12/manifest-2026-12-12.json"
+  },
+  "satcat-2026-12-12.csv.gz": {
+    "sha256": "8894e18c5e3b825bc0ff5b6ae357188759ba012f703cae1b93b3eb1eeb9ac766",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-12/satcat-2026-12-12.csv.gz"
+  },
+  "manifest-2026-12-13.json": {
+    "sha256": "c78c0d7dc84924099988b58bb0095ca32bc9b39b38c2a6c89c7ac8d0cc168439",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-13/manifest-2026-12-13.json"
+  },
+  "satcat-2026-12-13.csv.gz": {
+    "sha256": "fc793a40cdc70d7b1db771b52e981288b9fe404a6db0c3beb6bafd45e331e7b5",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-13/satcat-2026-12-13.csv.gz"
+  },
+  "manifest-2026-12-14.json": {
+    "sha256": "ea477d29f2f83fb139d4d805ffad6c71e7b4dbeda824691f8dacaa519f89fa44",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-14/manifest-2026-12-14.json"
+  },
+  "satcat-2026-12-14.csv.gz": {
+    "sha256": "6d4789300b2a9efd3752f604466e182db975551d19c07a3fa490261070de14ab",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-14/satcat-2026-12-14.csv.gz"
+  },
+  "manifest-2026-12-15.json": {
+    "sha256": "4c46d92e6d5c4052119bc12ace6ddd2c2a6391aaf802c010b1382d042b2681a9",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-15/manifest-2026-12-15.json"
+  },
+  "satcat-2026-12-15.csv.gz": {
+    "sha256": "62a21f5bd105f88fe34e129a9a69585bf2eae323c26d48b7b0e0b008515e13bd",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-15/satcat-2026-12-15.csv.gz"
+  },
+  "manifest-2026-12-16.json": {
+    "sha256": "1b1ae4ca699dc583369a2be4e899387b0aa80fbda4fc86a00a6c3f49f6ea8813",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-16/manifest-2026-12-16.json"
+  },
+  "satcat-2026-12-16.csv.gz": {
+    "sha256": "42d41a9871f37e7bce7f272e7d8bb9e28b614859a3175b016632cd6408402209",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-16/satcat-2026-12-16.csv.gz"
+  },
+  "manifest-2026-12-17.json": {
+    "sha256": "6036f7e4c702741906008a9845b978c35555e4acd8b0d7debf25783b5b561d67",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-17/manifest-2026-12-17.json"
+  },
+  "satcat-2026-12-17.csv.gz": {
+    "sha256": "30b3cd74bb05a97d8a2d0b12c1397719e17607135bf9f0ffcc51b8217899786d",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-17/satcat-2026-12-17.csv.gz"
+  },
+  "manifest-2026-12-18.json": {
+    "sha256": "b3c6a0816c58665b6ff3aac6f356af6d1b72a88e9723bba17baafa53776da2de",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-18/manifest-2026-12-18.json"
+  },
+  "satcat-2026-12-18.csv.gz": {
+    "sha256": "f09d83df7d2d4cbdfd1223abe30c523376ddaf6f33e70abaabda72c1fb258ff3",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-18/satcat-2026-12-18.csv.gz"
+  },
+  "manifest-2026-12-19.json": {
+    "sha256": "32b3f13030711362067a1d608c2d257fbadaef83e84a817d29e0ac7b42339ccd",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-19/manifest-2026-12-19.json"
+  },
+  "satcat-2026-12-19.csv.gz": {
+    "sha256": "e479c912eef50a10d230bbd80e10d3d350d3c1f62370bb5149e464b636c1d4d1",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-19/satcat-2026-12-19.csv.gz"
+  },
+  "manifest-2026-12-20.json": {
+    "sha256": "9c722d4a76b5fe751f78cef55099c527d3aec7f9bfd5215ad48fd568feeecf64",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-20/manifest-2026-12-20.json"
+  },
+  "satcat-2026-12-20.csv.gz": {
+    "sha256": "6ecf4bad128b660720abc9c0c071aac9c80ba60f0b5682c69ea5acae5199b81a",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-20/satcat-2026-12-20.csv.gz"
+  },
+  "gp-2026-12-20.ndjson.gz": {
+    "sha256": "2e6dca3a5692e9aec263aab9417f3f536e6621b37c63261f23016248942fbfe5",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-12-20/gp-2026-12-20.ndjson.gz"
+  },
+  "manifest-2026-11-09.json": {
+    "sha256": "a49d3578d3916821b5c391b7a26069acb408b175bab6edb8414078b31c1bf76b",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-09/manifest-2026-11-09.json"
+  },
+  "satcat-2026-11-09.csv.gz": {
+    "sha256": "effcc312c4bbe06a351d222bd4aea298da681025f2d3f8416a3e2fbbf59b4dae",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-09/satcat-2026-11-09.csv.gz"
+  },
+  "manifest-2026-11-08.json": {
+    "sha256": "e40ea2cd2c1694fb9b58847e62dc47c6bd3523d93351a2b6dc0b0db1fb1c0f46",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-08/manifest-2026-11-08.json"
+  },
+  "satcat-2026-11-08.csv.gz": {
+    "sha256": "a99be94b11d8592f45e097ce93ab63b34665ee323dd38de6756996311e68115b",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-08/satcat-2026-11-08.csv.gz"
+  },
+  "manifest-2026-11-07.json": {
+    "sha256": "789e294f60c190f14533149251e6aa2880a2073f01fb0a0b7fc6c407c7b9d3e0",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-07/manifest-2026-11-07.json"
+  },
+  "satcat-2026-11-07.csv.gz": {
+    "sha256": "cf34c1fd69d3b051288941ea457321e0c978b4adbc7aef457b67273d9e4650d4",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-07/satcat-2026-11-07.csv.gz"
+  },
+  "manifest-2026-11-06.json": {
+    "sha256": "ec7ca0b6e6608fc268cac9086fbe2dd7772dcf5fe2230b075732c85a1143e424",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-06/manifest-2026-11-06.json"
+  },
+  "satcat-2026-11-06.csv.gz": {
+    "sha256": "0bb62e992a7657f3f687d4b93b633cb6f6cadbde665957e729bd4ca5f0bb75b4",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-06/satcat-2026-11-06.csv.gz"
+  },
+  "manifest-2026-11-05.json": {
+    "sha256": "6a94270bc706885df07df20dcd430250db69a50b9f6f89c89f8631c9ecd0a6c9",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-05/manifest-2026-11-05.json"
+  },
+  "satcat-2026-11-05.csv.gz": {
+    "sha256": "42e195dbc46452e43a0918ca7b548e79070abed1570fa89227f59b5147bc5ed5",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-05/satcat-2026-11-05.csv.gz"
+  },
+  "manifest-2026-11-04.json": {
+    "sha256": "02f759f69db809d3f5c171ef91359f21a81a0378b37e533f790c3228a958e731",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-04/manifest-2026-11-04.json"
+  },
+  "satcat-2026-11-04.csv.gz": {
+    "sha256": "ab5b128d3735742e34b85d84ef5bf393d88c0d56c3f00fcabd5a89ea6296714a",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-04/satcat-2026-11-04.csv.gz"
+  },
+  "manifest-2026-11-03.json": {
+    "sha256": "1eea1dddbeda5d979b57b58dd9061d372f1c1a887a1813a1fc7aac23f1a3d8a5",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-03/manifest-2026-11-03.json"
+  },
+  "satcat-2026-11-03.csv.gz": {
+    "sha256": "742e9158e005aabda8d880520e428ee44f7fc6fbcea807370e60f03c39d1c8f0",
+    "url": "https://github.com/GautamTalksDev/dodge/releases/download/day-2026-11-03/satcat-2026-11-03.csv.gz"
+  }
+}

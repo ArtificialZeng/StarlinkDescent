@@ -1,0 +1,30 @@
+{
+ "day": "2026-11-08",
+ "files": {
+  "events-2026-11-08.json.gz": {
+   "bytes": 524765,
+   "sha256": "039728d0041f61479cf1b87ab9394092a7dfc2ec757e157b715593b564e07ee2"
+  },
+  "gp-2026-11-08.ndjson.gz": {
+   "bytes": 4968814,
+   "sha256": "90493861b0b0277aef8c4a6842d3bcf9313f7e0e79553c16807ff141be63f1d0"
+  },
+  "satcat-2026-11-08.csv.gz": {
+   "bytes": 1489832,
+   "sha256": "a99be94b11d8592f45e097ce93ab63b34665ee323dd38de6756996311e68115b"
+  },
+  "summary-2026-11-08.json": {
+   "bytes": 283752,
+   "sha256": "9804c03b2096648dc04b5b56c5312ac990a0a8ef61b40e3a21a6a1e4075ab46b"
+  },
+  "supgp-sources-2026-11-08.json": {
+   "bytes": 206,
+   "sha256": "51f40ea88a614de25bf7be272c646b7869f9d67d91f8fdb7aa4c0db27bbcf689"
+  }
+ },
+ "generated_at": "2026-11-09T08:46:31+00:00",
+ "previous": {
+  "day": "2026-11-07",
+  "sha256": "789e294f60c190f14533149251e6aa2880a2073f01fb0a0b7fc6c407c7b9d3e0"
+ }
+}
