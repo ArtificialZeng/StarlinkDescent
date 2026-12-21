@@ -29,3 +29,9 @@ python3 check.py
 [研究方法](METHODS.md) · [来源与许可](SOURCES.md) · [时间窗口](results/date_sensitivity.csv) · [高度阈值](results/height_sensitivity.csv) · [全部组合](results/grid.csv)
 
 轨道数据来自 [CelesTrak](https://celestrak.org/) 经 [DODGE](https://github.com/GautamTalksDev/dodge/releases) 归档。卫星状态来自 [J. McDowell 的 GCAT](https://planet4589.org/space/gcat/)，遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。日期使用 UTC。
+
+## 变化是否来自单次发射？
+
+每次剔除 109 个发射批次中的一个，未满五年占比的增幅始终在 **28.34 至 36.68 个百分点**。按窗口末年龄计算，全样本增幅为 32.01 个百分点。若按窗口初年龄计算，增幅为 42.64 个百分点，原因是第二个窗口内有 44 颗卫星满五年。结论只描述穿越样本。
+
+[`python3 launch_batches.py`](launch_batches.py)
