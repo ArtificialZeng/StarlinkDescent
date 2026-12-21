@@ -1,0 +1,31 @@
+# 星链卫星降轨调查
+
+[English](README.md) · [简体中文](README.zh-CN.md) · [研究目录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
+
+**向下穿过 400 公里线的星链卫星中，升空未满五年的占比从 34.9% 升至 66.9%。** 2026 年 11 月 30 日至 12 月 20 日，共有 414 颗卫星由 400 公里以上降至该高度或以下，其中 277 颗升空未满五年。前一个二十天窗口中，192 颗里有 67 颗未满五年。
+
+[中文双页报告](report.zh-CN.pdf) · [下载中文交互图](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.zh-CN.html) · [逐颗查阅 606 条穿越记录](results/crossings.csv)
+
+![两个二十天窗口的卫星年龄构成](crossings.svg)
+
+## 怎样理解这次变化
+
+**年龄构成和穿越概率回答的是两个问题。** 11 月 30 日仍高于 400 公里的匹配卫星中，较年轻组有 277 / 9,575 颗穿越，约为 2.9%。较老组有 137 / 379 颗穿越，约为 36.1%。两个组的起始高度、硬件与退役安排可能不同。
+
+**换日期后，穿越数量未必翻倍。** 各日期提前一周，数量由 279 降至 258。41 个高度阈值和 8 组日期的 328 次重叠比较中，只有 52 次至少翻倍。未满五年的占比在全部 328 次比较里都上升，最少上升 8.2 个百分点。
+
+**越过高度线无法认定重返大气层或卫星故障。** 后一窗口的 414 颗中，396 颗在 11 月 10 日至 30 日已经下降至少 10 公里。公开声明没有列出完整编号，无法逐颗认定它们属于某项退役计划。
+
+## 复算和资料
+
+从仓库根目录运行，使用 Python 3.10 或更新版本，无需联网。
+
+~~~sh
+python3 check.py
+~~~
+
+脚本核验原始数据、英文报告和结果文件，使用 SQL 重计卫星编号，并以第二种算法复核 328 次比较。中文文件是配套阅读版本。
+
+[研究方法](METHODS.md) · [来源与许可](SOURCES.md) · [时间窗口](results/date_sensitivity.csv) · [高度阈值](results/height_sensitivity.csv) · [全部组合](results/grid.csv)
+
+轨道数据来自 [CelesTrak](https://celestrak.org/) 经 [DODGE](https://github.com/GautamTalksDev/dodge/releases) 归档。卫星状态来自 [J. McDowell 的 GCAT](https://planet4589.org/space/gcat/)，遵循 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。日期使用 UTC。

@@ -1,5 +1,7 @@
 # Starlink Descent
 
+[English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng)
+
 **Two in three Starlinks descending through 400 km were under five years old.** Between 30 November and 20 December 2026, 277 of the 414 satellites that crossed that line had been in orbit for less than five years. In the previous 20 days, 67 of 192 were that young. Their share rose from **34.9% to 66.9%**.
 
 [Read the two-page PDF](report.pdf) · [Download the interactive report](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.html) · [Read the article](press-en.md) · [Inspect all 606 crossings](results/crossings.csv)
