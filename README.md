@@ -39,3 +39,9 @@ The check runs offline. It verifies file digests, recounts individual satellite 
 | Source files and archive checks | [Provenance](input/provenance.json) · [Manifests](input/manifests/) · [Checksums](SHA256SUMS) |
 
 Orbital records from [CelesTrak](https://celestrak.org/) via [DODGE](https://github.com/GautamTalksDev/dodge/releases). Object status data from [GCAT, J. McDowell](https://planet4589.org/space/gcat/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All dates UTC.
+
+## Does one launch explain the shift?
+
+Removing each of the 109 launch batches in turn leaves an increase of **28.34 to 36.68 percentage points** in the share younger than five years. At the end of each window the full-sample increase is 32.01 points. Using ages at the beginning instead raises it to 42.64 points because 44 satellites turned five during the later window. The comparison describes the crossing sample only.
+
+[`python3 launch_batches.py`](launch_batches.py)
