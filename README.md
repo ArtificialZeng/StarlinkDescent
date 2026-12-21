@@ -1,3 +1,39 @@
 # Starlink Descent
 
-A reproducible investigation of changes in Starlink satellite altitude and age across November and December 2026.
+**Two in three Starlinks descending through 400 km were under five years old.** Between 30 November and 20 December 2026, 277 of the 414 satellites that crossed that line had been in orbit for less than five years. In the previous 20 days, 67 of 192 were that young. Their share rose from **34.9% to 66.9%**.
+
+[Read the two-page PDF](report.pdf) · [Download the interactive report](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.html) · [Read the article](press-en.md) · [Inspect all 606 crossings](results/crossings.csv)
+
+![Each symbol represents one satellite. In the first 20 days, 67 of 192 crossings involved satellites under five. In the next 20 days the figure was 277 of 414.](crossings.svg)
+
+## Most were already descending
+
+On [1 December](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth), Starlink said it was directing about 1,000 satellites into controlled deorbit. Of the 414 that crossed 400 km in the later period, **396 had already dropped at least 10 km** between 10 and 30 November. The public statement did not list satellite IDs. Crossing 400 km cannot establish reentry, failure, or participation in that programme.
+
+Take **Starlink 3324** (NORAD 50814), launched on 6 January 2022. Its catalogue altitude was 471 km on 10 November, 443 km on 30 November and 383.5 km on 20 December. To trace it, save [report.html](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.html), open the file in a browser and choose STARLINK-3324 in the second chart. The charts, sliders and CSV export work offline.
+
+## Two questions that change the interpretation
+
+**Which group crossed more often?** Most crossings in the later period involved younger satellites, but far more of them started above the line. Among matched satellites above 400 km on 30 November, the crossing rate was **2.9%** for younger spacecraft (277 of 9,575) and **36.1%** for older ones (137 of 379). Hardware, altitude and retirement schedules vary across these groups.
+
+**Did crossings double?** In the main comparison, yes. Moving all dates back a week flips the direction, from 279 to 258. Counts at least doubled in just 52 of [328 overlapping comparisons](results/grid.csv). The share under five rose in **all 328**, by at least 8.2 percentage points. The comparisons cover 41 altitude thresholds and eight sets of dates in the same part of 2026.
+
+## Reproduce the findings
+
+Clone or [download the repository](https://github.com/ArtificialZeng/StarlinkDescent/archive/refs/heads/main.zip). From its root, run the following command with Python 3.10 or later. Only the standard library is required.
+
+~~~sh
+python3 check.py
+~~~
+
+The check runs offline. It verifies file digests, recounts individual satellite IDs in SQLite, reproduces all 14 result files, checks the 328 comparisons with a second algorithm, and rebuilds the interactive report and the chart above. The PDF is a print export, covered by its checksum.
+
+| To check | Open |
+| --- | --- |
+| Which satellites counted and why | [Methods](METHODS.md) · [Sources and credits](SOURCES.md) |
+| Counts, denominators and launch dates | [Two windows](results/flows.csv) · [Individual crossings](results/crossings.csv) |
+| How results depend on the definition | [Dates](results/date_sensitivity.csv) · [Heights](results/height_sensitivity.csv) · [Orbital periods](results/period_sensitivity.csv) |
+| The separate group of 904 satellites | [Catalogue matches](results/satellites.csv) · [39 snapshots](results/heights.csv) · [Identifiers](results/id_differences.csv) |
+| Source files and archive checks | [Provenance](input/provenance.json) · [Manifests](input/manifests/) · [Checksums](SHA256SUMS) |
+
+Orbital records from [CelesTrak](https://celestrak.org/) via [DODGE](https://github.com/GautamTalksDev/dodge/releases). Object status data from [GCAT, J. McDowell](https://planet4589.org/space/gcat/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). All dates UTC.

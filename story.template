@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starlink Descent | Who crossed 400 km?</title>
+<style>
+:root{--paper:#fcfbf7;--ink:#102b35;--muted:#4e6569;--faint:#d4ddda;--cyan:#167573;--gold:#ffad65;--mint:#77dcd0;--red:#ac431d;--night:#102f3a;--mono:"SFMono-Regular",Consolas,monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}body{margin:0;background:#e5ebe9;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,Arial,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}main{background:var(--paper);max-width:930px;margin:auto;box-shadow:0 8px 50px #1030390b}article{padding:44px 7.4% 36px}article+article{border-top:1px solid var(--faint)}.mast,footer,.row,.switch,.key{display:flex;align-items:center;justify-content:space-between;gap:12px}.mast{border-top:4px solid var(--ink);padding:13px 0 16px;font-size:13px;font-weight:650;letter-spacing:.065em}.mast span{font-family:var(--mono);color:var(--muted);letter-spacing:0;font-size:12px}.mast strong{display:flex;align-items:center;gap:9px}.seal{width:23px;height:16px;display:inline-block;position:relative;transform:rotate(-25deg);border:1.6px solid var(--cyan);border-radius:50%}.seal:before{position:absolute;content:"";width:7px;height:7px;top:-3px;right:0;background:var(--red);border-radius:50%}
+h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:900;text-wrap:balance;letter-spacing:-.025em}h1{font-size:clamp(32px,4.9vw,46px);line-height:1.26;margin:14px 0 19px}h2{font-size:clamp(28px,4.2vw,41px);line-height:1.34;margin:10px 0 15px}h3{font-size:21px;line-height:1.48;margin:24px 0 8px}p{font-size:17px;line-height:1.87;margin:0 0 12px;text-align:justify}a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}.intro{font-size:19px;line-height:1.74}.red{color:var(--red)}.stat{font-weight:700;color:var(--red)}
+figure{margin:25px 0 20px;padding:24px 27px;background:var(--night);color:#f4f8f4;border-radius:3px}.figtitle{font-size:18px;font-weight:650;margin-bottom:7px;line-height:1.5}.caption,figcaption,.note{font-size:13px;line-height:1.7;color:var(--muted)}figcaption,.caption{color:#c1d6d9}figcaption{margin-top:14px}.key{justify-content:start;font-size:13px;gap:22px;flex-wrap:wrap}.key span{display:inline-flex;gap:8px;align-items:center}.key i{width:9px;height:9px;border-radius:50%;background:var(--gold)}.key i.b{background:var(--mint);border-radius:0}
+.periods{display:grid;grid-template-columns:1fr 1fr;gap:7%;margin-top:21px}.when{font-size:13px;color:#d0e1e1;letter-spacing:.03em}.value{font-family:Georgia,serif;font-size:50px;line-height:1.15;font-variant-numeric:lining-nums;margin:3px 0 10px}.value small{font:14px system-ui}.dots{display:block;width:100%;height:auto}.pieces{display:flex;justify-content:space-between;align-items:center;font-size:14px;line-height:1.5;margin-top:11px;border-top:1px solid #36606b;padding-top:8px;color:var(--mint)}.pieces b{color:var(--gold)}.switch{margin-top:19px;flex-wrap:wrap;font-size:13px;border-top:1px solid #36606b;padding-top:14px}.switch label{flex:1;display:block}.switch input{display:block;width:100%;accent-color:var(--gold);height:23px;margin:4px 0 0}.switch b{font-weight:600}button,select{font:inherit;cursor:pointer}button{border:1px solid #52717a;color:#eefaf6;background:none;padding:6px 10px;border-radius:4px}button[aria-pressed=true]{color:var(--night);background:#d1f5ed;border-color:#d1f5ed;font-weight:700}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.callout{border-left:3px solid var(--cyan);margin:20px 0;padding:2px 0 2px 16px;color:var(--muted);font-size:15px;line-height:1.8}
+footer{font-size:12px;line-height:1.55;letter-spacing:.02em;color:var(--muted);margin-top:30px;border-top:1px solid #a9bcbb;padding-top:12px}footer strong{font-family:var(--mono);white-space:nowrap}.plot{height:325px;position:relative;margin-top:14px}canvas{display:block;width:100%;height:100%}.track .key i{height:2px;width:17px;border-radius:0}.track .key i.b{opacity:.7}.track .row{margin-top:12px;font-size:14px;flex-wrap:wrap}.track select{max-width:100%;background:var(--night);color:white;border:1px solid #79989e;padding:6px;font-size:14px;border-radius:3px}.track output{color:var(--gold);font-weight:600}input[type=range]{width:100%;accent-color:var(--gold);cursor:pointer;margin:14px 0 0}
+.lens{padding:15px 0;border-block:1px solid var(--faint);margin:20px 0}.lens p{font-size:15px;margin:0}.lens small{display:block;margin-bottom:6px;color:var(--cyan);font-weight:700}.small p{font-size:15px;line-height:1.8;margin-bottom:8px}.refs{font-size:13px;line-height:2;color:var(--muted)}.refs a{white-space:nowrap;margin-right:10px}details{padding:13px 0;border-top:1px solid var(--faint);margin-top:20px}summary{cursor:pointer;color:var(--cyan);font-size:16px;font-weight:650;margin-bottom:8px}.small table{border-collapse:collapse;width:100%;font-size:13px;text-align:right;margin:10px 0 15px}td,th{padding:7px 4px;border-bottom:1px solid var(--faint)}td:first-child,th:first-child{text-align:left}
+@media screen and (max-width:600px){article{padding:22px 5.2%}.mast,.mast span{font-size:11px}.mast{letter-spacing:0}.mast span{font-size:10px}h1 br{display:none}h1{font-size:32px;line-height:1.36}h3{font-size:19px}p,.intro{font-size:16px}figure{margin:22px -2.5% 16px;padding:16px 13px}.figtitle{font-size:16px}.key{font-size:12px;gap:12px}.value{font-size:38px}.value small,.switch{font-size:12px}.pieces{font-size:12px;flex-wrap:wrap;gap:3px}.when{font-size:11px}.periods{gap:5%;margin-top:16px}.switch{gap:7px}.switch label{flex:1 0 100%}.switch button{padding:9px 14px;min-height:42px}.plot{height:280px}.track .row{gap:8px}.track select{min-height:40px}.track output{font-size:13px}.caption,figcaption,.note,.refs{font-size:12px}footer{font-size:11px}.small table{font-size:12px}.small p{font-size:14px}.lens p{font-size:14px}}
+@page{size:A4;margin:0}
+@media print{
+body{background:var(--paper);-webkit-print-color-adjust:exact;print-color-adjust:exact}main{width:210mm;box-shadow:none}article{width:210mm;height:296mm;padding:12mm 16mm 11mm;position:relative;break-after:page}article:last-child{break-after:auto;border:0}.mast{padding:9px 0 11px;font-size:12px}h1{font-size:37px;line-height:1.23;margin:10px 0 14px}h2{font-size:33px;margin:9px 0 12px}h3{font-size:18px;margin:16px 0 6px}p,.intro{font-size:15px;line-height:1.72;margin-bottom:9px}.intro{font-size:16px}figure{margin:17px 0 13px;padding:17px 23px}.figtitle{font-size:16px}.key,.when{font-size:12px}.value{font-size:38px;margin:2px 0 5px}.periods{margin-top:13px}.pieces{font-size:13px;padding-top:5px;margin-top:6px}.callout{margin:12px 0;font-size:14px}.plot{height:235px;margin-top:8px}figcaption,.note,.caption{font-size:12px;line-height:1.6}figcaption{margin-top:9px}.lens{margin:13px 0;padding:10px 0}.lens small{margin-bottom:4px}.small p,.lens p{font-size:14px;line-height:1.72}.refs{font-size:12px;line-height:1.8}footer{position:absolute;bottom:10mm;left:16mm;right:16mm;font-size:11px;margin:0}.screen,details{display:none!important}a{color:var(--cyan)}
+}
+p{text-align:left;line-height:1.65}h1,h2{font-weight:700;line-height:1.1}.callout,.small p,.lens p{line-height:1.6}.pieces span{white-space:nowrap}.switch label{font-weight:500}.switch b{color:var(--gold)}
+@media screen and (max-width:600px){.mast span{white-space:nowrap}.mast{font-size:10px}h1{line-height:1.12}.when{letter-spacing:0}.value{font-size:32px}.key{gap:8px 16px}.pieces{flex-direction:column;align-items:start}.switch input{margin-top:6px}.small table{font-size:11px}th{padding:6px 2px}.refs a{display:inline-block}}
+@media print{p,.intro{font-size:14px;line-height:1.48}.intro{font-size:15px}.callout,.small p,.lens p{font-size:13.5px;line-height:1.5}h1{font-size:35px}h2{font-size:33px}h3{font-size:17px}.mast strong{font-size:11px}.refs{font-size:11px}.note,figcaption{line-height:1.45}}
+</style></head>
+<body><main>
+<article>
+<div class="mast"><strong><i class="seal"></i>DATA INVESTIGATION &nbsp;/&nbsp; LOW EARTH ORBIT</strong><span>21 DEC 2026</span></div>
+<h1>Two in three Starlinks descending through 400 km were under five years old</h1>
+<p class="intro">Between 30 November and 20 December, 414 Starlink satellites descended from above 400 km to that altitude or lower. Of those, <b class="red">277 were less than five years old</b> at the end of the period. Their share rose from 34.9% in the preceding 20 days to 66.9%.</p>
+<p>On 1 December, <a href="https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth">Starlink said</a> it was directing about 1,000 satellites into controlled deorbit under a stricter ground contact requirement. The statement gave no satellite IDs. We matched public orbital records to see which spacecraft were already descending.</p>
+<figure>
+<div class="figtitle" id="flowtitle">Downward crossings at 400 km</div>
+<div class="key"><span><i></i>Under five years old</span><span><i class="b"></i>Five years or older</span></div>
+<div class="periods" aria-live="polite">
+<div><div class="when" id="when1">10 Nov – 30 Nov</div><div class="value" id="v1"></div><svg id="f1" class="dots" viewBox="0 0 270 120" role="img"></svg><div class="pieces" id="p1"></div></div>
+<div><div class="when" id="when2">30 Nov – 20 Dec</div><div class="value" id="v2"></div><svg id="f2" class="dots" viewBox="0 0 270 120" role="img"></svg><div class="pieces" id="p2"></div></div>
+</div>
+<div class="switch screen">
+<label>Altitude &nbsp; <b id="hval">400 km</b><input type="range" min="380" max="420" step="1" value="400" id="alt"></label>
+<label>Move dates earlier &nbsp; <b id="sval">0 days</b><input type="range" min="0" max="7" value="0" id="shift"></label>
+<button id="reset">Reset</button></div>
+<div class="screen" style="margin-top:9px;color:#ffcb98;font-size:14px" id="change" aria-live="polite"></div>
+<figcaption>Each symbol represents one satellite that started above the threshold and ended at or below it. Age is measured from launch to each period’s end.<span class="screen"> The sliders change this chart only.</span></figcaption>
+</figure>
+<h3>Which launch years account for the extra 222 crossings?</h3>
+<p>Crossings rose from 125 to 137 for satellites launched before 2022. Later launches accounted for <b>210 of the 222 extra crossings</b> (94.6%). The 2022 cohort alone went from 59 to 213.</p>
+<p><b>Older satellites were much more likely to cross.</b> Among satellites that started above 400 km and had records at both ends of the later period, 137 of 379 older satellites crossed (36.1%), compared with 277 of 9,575 younger ones (2.9%).</p>
+<p>Starlink measures its design service life of at least five years from arrival at operational altitude. Age since launch cannot tell us when service ended or whether a satellite failed.</p>
+<div class="callout"><b>Why 400 km?</b> It lies between <a href="https://space-safety.starlink.com/docs/space-safety-articles/constellation_altitudes/">Starlink’s two main operating bands</a> of 330–370 km and 450–490 km. A crossing alone cannot confirm reentry or link a satellite to the announced programme.</div>
+<footer><span>CelesTrak SATCAT &nbsp;/&nbsp; DODGE daily archives &nbsp;·&nbsp; All dates UTC</span><strong>01 / 02</strong></footer>
+</article>
+<article>
+<div class="mast"><strong><i class="seal"></i>ORBITAL HISTORY &nbsp;/&nbsp; TIMELINE</strong><span>10 NOV – 20 DEC 2026</span></div>
+<h2>Most were already descending</h2>
+<p class="intro">Of the 414 satellites that crossed in the later period, <b class="red">396 had already dropped at least 10 km</b> between 10 and 30 November. The crossing dates cannot tell us when operators sent a command.</p>
+<div class="lens"><small>ONE SATELLITE &nbsp; / &nbsp; STARLINK-3324 &nbsp; · &nbsp; NORAD 50814</small><p>Starlink 3324 launched on 6 January 2022. Its catalogue altitude fell from 471 km on 10 November to 443 km on 30 November, then to 383.5 km on 20 December. It lost 87.5 km in 40 days.</p></div>
+<p>On 20 December, astronomer Jonathan McDowell’s <a href="https://planet4589.org/space/gcat/">GCAT catalogue</a> listed 907 orbiting Starlinks as lowering their orbits for reentry. CelesTrak already had reentry dates for three. Of the remaining 904, <b>777</b> had dropped at least 10 km between 10 and 30 November.</p>
+<figure class="track">
+<div class="figtitle">Tracing the 904 satellites back through time</div>
+<div class="key"><span><i class="b"></i>Individual satellite</span><span><i></i>Median altitude</span><span id="picked" style="display:none;color:white">Selected satellite in white</span></div>
+<div class="plot"><canvas id="path" role="img" aria-label="Median altitude fell from 448.75 km on 10 November to 409.5 km on 30 November, then to 371.5 km on 20 December."></canvas></div>
+<div class="screen">
+<div class="row"><select id="sat" aria-label="Select a satellite"><option value="">All satellites · Median</option></select><output id="readout" aria-live="polite"></output></div>
+<input type="range" min="0" max="38" value="20" id="date" aria-label="Select a catalogue date">
+</div>
+<figcaption>The sample is fixed as of 20 December. The gap marks missing archives for 2–3 December. Some consecutive snapshots repeat the same heights. This group includes 413 of the 414 later crossings.</figcaption>
+</figure>
+<div class="small">
+<h3>What changes when we move the dates?</h3>
+<p>Moving all dates back a week reversed the trend in counts, from 279 crossings to 258. We tested 41 thresholds from 380 to 420 km in 1 km steps and shifted the dates by zero to seven days. Counts at least doubled in only 52 of 328 combinations. <b>The younger share rose in all 328, by at least 8.2 percentage points.</b> These comparisons overlap.</p>
+<p>We matched 11,158 satellites in the first period and 11,142 in the second. We averaged the heights at apogee and perigee. All 606 crossings also showed shorter orbital periods in both standard orbital elements and supplemental elements fitted to SpaceX ephemerides. The products share sources. Neither identifies the satellites in the announcement.</p>
+<details class="screen"><summary>Explore the methods, launch years and satellite records</summary>
+<p>We selected CelesTrak payloads named STARLINK- followed by a satellite number, with no recorded reentry date and usable heights at both ends. Zero satellites above the line in the first period and three in the second lacked an end height. Another 69 and 52 crossed upwards. Counts of downward crossings exclude both groups.</p>
+<p>Requiring a net drop of at least 20 km leaves 189 and 382 crossings. In a separate test using supplemental orbital elements, 181 and 417 satellites went from an orbital period above 92.5 minutes to that value or less. The thresholds differ. Catalogue updates may lag, and a satellite could cross several times between snapshots.</p>
+<p>For the 606 primary crossings, the under-five group coincides with satellites launched in 2022 or later. The table groups satellites by launch year. The interactive chart uses calendar age at each period’s end. All 328 scenarios are sensitivity checks on overlapping data.</p>
+<table><thead><tr><th>Launch year</th><th>First 20 days</th><th>Next 20 days</th><th>Change</th></tr></thead><tbody id="cohorts"></tbody></table>
+<p>For the second chart we used GCAT entries marked “In Earth orbit” with R in the eighth position of the Type field. We matched NORAD numbers and checked names and international designators. A spacecraft can still manoeuvre during controlled deorbit. GCAT classifications can change retrospectively.</p>
+<p>Among the 904, 858 dropped at least 5 km by 30 November and 608 dropped at least 20 km. Restricting the analysis to the 900 with consistent identifiers in both orbital products leaves 775 with a drop of at least 10 km.</p>
+<p>Of 9,494 satellites at 450–490 km on 10 November, 372 were at or below 400 km on 20 December. Of these, 355 had dropped at least 10 km by 30 November. See the <a href="https://github.com/ArtificialZeng/StarlinkDescent">research repository</a> for the complete method, source manifests and checksums.</p>
+<button id="save" style="background:#10595c;color:white;border:none;padding:10px 14px">Download all 606 crossings as CSV</button>
+</details>
+<div class="refs"><b>Sources &nbsp; </b><a href="https://x.com/Starlink/status/2127899959060222013">Announcement</a><a href="https://github.com/GautamTalksDev/dodge/releases">Daily archives</a><a href="https://celestrak.org/satcat/satcat-format.php">SATCAT fields</a><a href="https://celestrak.org/NORAD/elements/supplemental/">Supplemental data</a><a href="https://planet4589.org/space/gcat/web/intro/type.html">GCAT codes</a><a href="https://github.com/ArtificialZeng/StarlinkDescent">Code and data</a></div>
+</div>
+<footer><span>Orbits &nbsp; CelesTrak / DODGE &nbsp;·&nbsp; Classification &nbsp; J. McDowell, GCAT (CC BY 4.0)</span><strong>02 / 02</strong></footer>
+</article>
+</main>
+<script>
+const data=__STORY_DATA__;
+const $=id=>document.getElementById(id);
+function showFlows(k){
+ $('flowtitle').textContent='Downward crossings at '+k+' km';
+ const sh=Number($('shift').value),pair=data.grid[sh+'-'+k];
+ $('hval').textContent=k+' km';$('sval').textContent=sh+(sh===1?' day':' days');
+ const lab=i=>{let d=new Date(Date.UTC(2026,10,10+i*20-sh));return d.getUTCDate()+(d.getUTCMonth()===10?' Nov':' Dec')};
+ $('when1').textContent=lab(0)+' – '+lab(1);$('when2').textContent=lab(1)+' – '+lab(2);
+ const delta=pair[1][0]-pair[0][0],pp=100*(pair[1][1]/pair[1][0]-pair[0][1]/pair[0][0]);
+ $('change').textContent='Crossings '+(delta>=0?'increased':'decreased')+' by '+Math.abs(delta)+'. The share under five rose by '+pp.toFixed(1)+' percentage points.';
+ for(let i of [1,2]){
+ const [n,y]=pair[i-1],el=$('f'+i);
+ $('v'+i).innerHTML=n+' <small>satellites</small>';
+ $('p'+i).innerHTML='<b>'+y+' ('+(100*y/n).toFixed(1)+'%)</b><span>'+(n-y)+' aged 5+</span>';
+ el.setAttribute('aria-label',n+' satellites, '+y+' under five and '+(n-y)+' aged five or older');
+ let s='';
+ for(let j=0;j<n;j++){let x=4.5+7.5*(j%36),v=4.5+8.4*Math.floor(j/36);
+ s+=j<y?'<circle cx="'+x+'" cy="'+v+'" r="2.83" fill="#ffad65"/>':'<rect x="'+(x-2.45)+'" y="'+(v-2.45)+'" width="4.9" height="4.9" fill="#77dcd0"/>';}
+ el.innerHTML=s;
+ }}
+function reset(){ $('alt').value='400';$('shift').value='0';showFlows(400)}
+$('reset').onclick=reset;$('alt').oninput=$('shift').oninput=()=>showFlows(Number($('alt').value));reset();
+for(let [yr,p] of Object.entries(data.years))$('cohorts').innerHTML+='<tr><td>'+yr+'</td><td>'+p[0]+'</td><td>'+p[1]+'</td><td>'+(p[1]>p[0]?'+':'')+(p[1]-p[0])+'</td></tr>';
+const list=$('sat'),slider=$('date'),cv=$('path');
+data.sats.forEach(([id,name,h],i)=>list.add(new Option(name+' · '+id,i)));
+const labels=data.daily.map(d=>d[0]),days=labels.map(s=>(Date.parse(s)-Date.parse(labels[0]))/86400000);
+function render(){
+ const W=cv.clientWidth,H=cv.clientHeight,mobile=W<500,ratio=3;cv.width=W*ratio;cv.height=H*ratio;
+ const ctx=cv.getContext('2d');ctx.scale(ratio,ratio);ctx.fillStyle='#102f3a';ctx.fillRect(0,0,W,H);const left=mobile?31:39,right=W-9,top=27,bot=H-26;
+ const x=d=>left+d/40*(right-left),y=h=>bot-(h-190)/365*(bot-top);
+ function line(x1,y1,x2,y2,color,width=1){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}
+ function txt(t,a,b,c,al='left',bold=false){ctx.font=(bold?'600 ':'')+(mobile?11:12)+'px Arial,sans-serif';ctx.fillStyle=c;ctx.textAlign=al;ctx.fillText(t,a,b)}
+ for(let h of [200,300,400,500]){line(left,y(h),right,y(h),h===400?'#87acb1':'#32545e');txt(h,left-6,y(h)+4,'#c0dbdd','right')}
+ txt('km',1,14,'#d2e8e8');txt('1 Dec announcement',x(21),14,'#f9ede0','center');
+ for(let d of [0,10,20,30,40])txt(d>20?(d-20)+' Dec':(d+10)+' Nov',x(d),H-5,'#d2e8e8',d==0?'left':d==40?'right':'center');
+ function path(vals,color,lw){ctx.strokeStyle=color;ctx.lineWidth=lw;ctx.beginPath();vals.forEach((v,j)=>{let a=x(days[j]),b=y(v);if(!j||days[j]-days[j-1]>1)ctx.moveTo(a,b);else ctx.lineTo(a,b)});ctx.stroke()}
+ const pick=list.value===''?null:data.sats[Number(list.value)];
+ for(let t of data.sats)path(t[2],pick?'rgba(111,209,199,.043)':'rgba(111,209,199,.085)',.77);
+ ctx.setLineDash([3,4]);line(x(21),19,x(21),bot,'#f4ead6',1.05);ctx.setLineDash([]);
+ const idx=Number(slider.value),arr=pick?pick[2]:data.daily.map(q=>q[1]),h=arr[idx];
+ if(pick)path(data.daily.map(q=>q[1]),'#ffad65',1.35);
+ path(arr,pick?'#ffffff':'#ffad65',pick?2.6:2.8);
+ if(!printing){const xx=x(days[idx]);line(xx,top,xx,bot,'#bcdce496');ctx.beginPath();ctx.arc(xx,y(h),4,0,Math.PI*2);ctx.fillStyle='#fff';ctx.fill();ctx.strokeStyle='#102f3a';ctx.lineWidth=1;ctx.stroke()}
+ $('picked').style.display=pick?'inline-flex':'none';
+ $('readout').textContent=Number(labels[idx].slice(8))+(labels[idx].slice(5,7)==='11'?' Nov':' Dec')+' · '+(pick?'Altitude ':'Median ')+h+' km'+(pick?'':' · '+data.daily[idx][2]+' at or below 400 km');
+}
+let printing=false;window.addEventListener('resize',render);slider.oninput=render;list.onchange=render;
+window.addEventListener('beforeprint',()=>{printing=true;list.value='';reset();render()});window.addEventListener('afterprint',()=>{printing=false;render()});render();
+$('save').onclick=()=>{const blob=new Blob(['\ufeff'+data.csv],{type:'text/csv;charset=utf-8'});const u=URL.createObjectURL(blob);const a=document.createElement('a');a.href=u;a.download='starlink-crossings-606.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)};
+</script></body></html>
