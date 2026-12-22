@@ -1,0 +1,6 @@
+filename,source,bytes,sha256
+cel.csv,https://celestrak.org/pub/satcat.csv,6832992,3f4598a6a7d43658a7168abf1df36028a4a911b7787f354edf0068ab6cbe6672
+sat.tsv,https://planet4589.org/space/gcat/tsv/cat/satcat.tsv,19302232,46fefaebe4467710164985fdac7e7557c792cb814b8355779e9a5a4d72fb83ce
+satcat100k.tsv,https://planet4589.org/space/gcat/tsv/cat/satcat100k.tsv,497293,f83f247952a3beeeb930801e40a90d47f72c1d5029914b58f8e725f01a26aabc
+auxcat.tsv,https://planet4589.org/space/gcat/tsv/cat/auxcat.tsv,3443260,7acda10f2d71e477dc34487e9761e992ee665ec85db99bde02fd7845f5fba5fd
+ecat.tsv,https://planet4589.org/space/gcat/tsv/cat/ecat.tsv,2195611,c19c68ecdcc95f2b98f7a7da36702421938d4fe67f760f1fceb3b47ee1f00fe8

@@ -8,6 +8,14 @@
 
 ![两个二十天窗口的卫星年龄构成](crossings.svg)
 
+## 从穿越轨道高度到目录日期
+
+| 专题 | 主要发现 | 证据 |
+| --- | --- | --- |
+| [再入目录](studies/ReturnLedger/README.zh-CN.md) | 固定 53 个日期，以后期快照的 136 条载荷记录为参照，同日快照按编号和日期匹配 **4 条**，七天后匹配 **134 条**。快照时刻不一。 | [数据](studies/ReturnLedger/paired_lags.csv) · [离线报告](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/studies/ReturnLedger/ReturnLedger.html) |
+
+目录研究覆盖不同运营方的地球轨道载荷，记录中的衰减日期无法确定碎片落地时间。下文 400 公里研究单独考察高度变化。
+
 ## 怎样理解这次变化
 
 **年龄构成和穿越概率回答的是两个问题。** 11 月 30 日仍高于 400 公里的匹配卫星中，较年轻组有 277 / 9,575 颗穿越，约为 2.9%。较老组有 137 / 379 颗穿越，约为 36.1%。两个组的起始高度、硬件与退役安排可能不同。

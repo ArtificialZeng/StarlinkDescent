@@ -1,0 +1,15 @@
+sat_period,gcat_status,gcat_period,count
+before,AR,before,261
+before,D,before,326
+before,L,before,948
+before,L?,before,2
+before,R,before,2007
+before,R,since,1
+before,R?,before,1
+before,unmatched,no match,123
+since,AR,since,11
+since,D,since,34
+since,L,since,4
+since,R,before,1
+since,R,since,3435
+since,unmatched,no match,243

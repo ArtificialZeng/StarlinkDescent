@@ -8,6 +8,14 @@
 
 ![Each symbol represents one satellite. In the first 20 days, 67 of 192 crossings involved satellites under five. In the next 20 days the figure was 277 of 414.](crossings.svg)
 
+## From orbital crossings to catalog dates
+
+| Study | Finding | Evidence |
+| --- | --- | --- |
+| [Reentry catalog](studies/ReturnLedger/README.md) | For 53 fixed dates, **4 of 136** payload records in the reference archive matched on the same date and **134** matched seven days later. Snapshot times vary. | [Data](studies/ReturnLedger/paired_lags.csv) · [Offline report](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/studies/ReturnLedger/ReturnLedger.html) |
+
+The catalog study covers Earth payloads across operators. A recorded decay date cannot establish when debris reached the ground. The 400 km study below tracks a separate orbital milestone.
+
 ## Most were already descending
 
 On [1 December](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth), Starlink said it was directing about 1,000 satellites into controlled deorbit. Of the 414 that crossed 400 km in the later period, **396 had already dropped at least 10 km** between 10 and 30 November. The public statement did not list satellite IDs. Crossing 400 km cannot establish reentry, failure, or participation in that programme.
