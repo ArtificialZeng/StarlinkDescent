@@ -8,6 +8,19 @@
 
 ![两个二十天窗口的卫星年龄构成](crossings.svg)
 
+## 历史目录中的有效载荷
+
+以下四个专题分别考察时间窗、逐日记录、历年计数和载荷身份。单凭衰减日期无法判断落地地点。
+
+| 专题 | 代表性发现 | 记录 |
+| --- | --- | --- |
+| [跨越世界时午夜的再入窗口](studies/ReentryWindows/README.zh-CN.md) | 严格限定为航天器本体、且时间窗口不跨 UTC 午夜时，记录覆盖连续 6 天。放宽口径后覆盖 12 天。 | [1](studies/ReentryWindows/README.zh-CN.md#r054) |
+| [每天都有载荷衰减记录吗？](studies/DecayCalendar/README.zh-CN.md) | 2025 年有 343 天出现载荷衰减记录，其中 90 天只有星链。排除星链后剩 253 天，最长连续段从 95 天缩短至 16 天。仅看星链，有 287 天留下记录。 | [7](studies/DecayCalendar/README.zh-CN.md#r059) |
+| [把星链的 671 条记录放进卫星编目史](studies/PayloadHistory/README.zh-CN.md) | 2025 年星链和 2023 年全球有效载荷的轨道衰减条目均为 671 条。2024 年全球有 1,085 条，超过星链这项数字。 | [4](studies/PayloadHistory/README.zh-CN.md#r077) |
+| [2024 年升空的卫星为何标着 1998 年？](studies/StationDates/README.zh-CN.md) | 按 NORAD 编号配对 390 条记录，GCAT 中 371 条可读出发射年份，全部比 CelesTrak 的 1998 年晚 13 至 26 年。另有 19 条年份待定。 | [4](studies/StationDates/README.zh-CN.md#r079) |
+
+[按学科浏览全部 103 条记录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md) · 各条结果沿用相应专题的适用条件，归档时未独立复算。
+
 ## 从穿越轨道高度到目录日期
 
 | 专题 | 主要发现 | 证据 |

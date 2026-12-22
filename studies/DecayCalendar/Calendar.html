@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>星链与连续 95 天的轨道衰减记录</title>
+<style>
+:root{--bg:#080d1a;--card:#10192d;--line:#223356;--txt:#f1f5f9;--sub:#94a3b8;--cya:#38bdf8;--amb:#fbbf24;--ros:#fb7185}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(900px 420px at 50% 0,#162647 0,var(--bg) 72%);color:var(--txt);font:14px/1.55 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:16px 10px 32px}
+.wrap{max-width:960px;margin:0 auto;display:grid;gap:14px}
+.hdr,.box,.notes{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.tag{display:inline-block;font-size:12px;font-weight:700;color:var(--cya);background:#0ea5e91f;border:1px solid #38bdf855;padding:2px 9px;border-radius:99px;margin-bottom:8px}
+h1{font-size:clamp(19px,3.2vw,26px);line-height:1.28;margin-bottom:6px;letter-spacing:.2px}
+.lead{color:var(--sub);font-size:13.5px}
+.sw-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#0b1222;border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.sw-grp{display:flex;align-items:center;gap:8px;flex-wrap:wrap;width:100%;justify-content:center}
+.mbtn{flex:1 1 210px;border:1px solid var(--line);background:#131f38;color:var(--sub);padding:9px 12px;border-radius:9px;font:600 13.5px/1.3 inherit;cursor:pointer;transition:.18s}
+.mbtn.on{color:#fff;border-color:var(--cya);background:#0284c738;box-shadow:0 0 14px #0ea5e92e}
+.mbtn.exc.on{border-color:var(--amb);background:#d9770633;box-shadow:0 0 14px #f59e0b2e}
+
+.pill{position:relative;width:50px;height:28px;border-radius:99px;background:#0ea5e944;border:1px solid var(--cya);cursor:pointer;flex:0 0 auto;transition:.2s}
+.pill::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.pill.exc{background:#f59e0b44;border-color:var(--amb)}
+.pill.exc::after{transform:translateX(22px)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.kpi{background:#0b1222;border:1px solid var(--line);border-radius:11px;padding:12px 14px}
+.kpi .k{font-size:12px;color:var(--sub)}
+.kpi .v{font-size:25px;font-weight:800;margin:2px 0;font-variant-numeric:tabular-nums}
+.kpi .v.cya{color:var(--cya)}.kpi .v.amb{color:var(--amb)}.kpi .v.ros{color:var(--ros)}
+.kpi .s{font-size:12px;color:var(--sub)}
+.top-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.top-row h2{font-size:15px}
+.leg{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--sub)}
+.lg{display:inline-flex;align-items:center;gap:5px}
+.sw{width:13px;height:13px;border-radius:3px;display:inline-block}
+.sw-a{background:#0ea5e955;border:1px solid var(--cya);box-shadow:inset 0 2px 0 var(--cya)}
+.sw-b{background:#152744;border:1px solid #3b66a8}
+.sw-p{background:#f59e0b4d;border:1.5px solid var(--amb)}
+.sw-z{background:repeating-linear-gradient(-45deg,#331424,#331424 3px,#190c16 3px,#190c16 6px);border:1px dashed var(--ros)}
+.strip-box{margin-bottom:12px}
+.strip{display:grid;grid-template-columns:repeat(95,1fr);height:18px;border-radius:5px;overflow:hidden;border:1px solid var(--line);background:#090f1d}
+.tk{border-right:1px solid #080d1a66;cursor:pointer}
+.tk.c-all{background:#38bdf8}.tk.c-sl{background:#7dd3fc}
+.tk.c-10{background:var(--amb)}.tk.c-oth{background:#2c5282}.tk.c-gap{background:#fb718544}
+.tk.sel{outline:2px solid #fff;z-index:2}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--sub);margin-top:3px;font-variant-numeric:tabular-nums}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;font-size:12px;color:var(--sub);margin-bottom:4px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.pad,.cell{min-height:50px;border-radius:7px;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-variant-numeric:tabular-nums}
+.pad{background:#0a1020;border:1px solid #16223b;color:#475569;font-size:11px}
+.cell{cursor:pointer;font-family:inherit;color:var(--txt);transition:transform .12s,border-color .15s;position:relative}
+.cell:hover{transform:translateY(-1px)}
+.cell.sel{outline:2px solid #fff;outline-offset:1px;z-index:2}
+.cell .d{font-size:12px;font-weight:700;line-height:1.2}
+.cell .m1{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.cell .b{font-size:10px;line-height:1.2;margin-top:3px;padding:0 3px;border-radius:3px}
+.st-inc{background:linear-gradient(180deg,#0ea5e93b,#0284c71f);border:1px solid #38bdf888;box-shadow:inset 0 2px 0 var(--cya)}
+.st-inc .b{color:#bae6fd}
+.st-inc.sl .b{color:#fde68a;background:#f59e0b24}
+.st-10{background:linear-gradient(180deg,#f59e0b4a,#b4530926);border:1.5px solid var(--amb);box-shadow:inset 0 2px 0 var(--amb),0 0 10px #f59e0b26}
+.st-10 .b{color:#fef3c7;font-weight:700}
+.st-oth{background:#132440;border:1px solid #35598f}
+.st-oth .b{color:#93c5fd}
+.st-gap{background:repeating-linear-gradient(-45deg,#2e1322,#2e1322 5px,#170c16 5px,#170c16 10px);border:1px dashed var(--ros);color:#fecdd3}
+.st-gap .b{color:var(--ros);font-weight:700}
+.insp{position:static;margin-top:12px;background:#0b1325f2;border:1px solid #3b5584;border-radius:10px;padding:10px 12px;box-shadow:0 6px 20px #0009}
+.insp-h{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:3px;font-weight:700;font-size:13.5px}
+.bdg{font-size:11.5px;padding:1px 7px;border-radius:99px;font-weight:600}
+.bdg-c{background:#0ea5e933;color:#7dd3fc;border:1px solid #38bdf866}
+.bdg-a{background:#f59e0b33;color:#fde68a;border:1px solid #fbbf2466}
+.bdg-r{background:#fb71852e;color:#fda4af;border:1px solid #fb718566}
+.insp p{font-size:12.5px;color:#cbd5e1}
+.notes{display:grid;gap:8px;font-size:12.5px;color:var(--sub)}
+.notes b{color:var(--txt)}
+code{background:#091020;border:1px solid var(--line);padding:1px 5px;border-radius:4px;color:#cbd5e1;font-size:12px;word-break:break-all}
+@media(max-width:480px){
+  .hdr,.box,.notes{padding:12px}
+  .grid,.wk{gap:3px}
+  .pad,.cell{min-height:46px;padding:3px 1px}
+  .cell .d{font-size:10.5px;letter-spacing:-.3px}
+  .cell .b{font-size:9.5px;padding:0 1px}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hdr">
+    <span class="tag">航天调查　/　2025 年卫星目录</span>
+    <h1>连续 95 天的轨道衰减记录，去掉星链还剩几天？</h1>
+    <p class="lead">2025 年 3 月 5 日至 6 月 7 日，卫星目录每天都列有有效载荷的轨道衰减记录。其中 22 天，所有记录都来自星链。切换下方开关，看看去掉星链后，同一时段内最长连续记录有多长。</p>
+  </header>
+
+  <section class="sw-bar" aria-label="包含与排除星链场景开关">
+    <div class="sw-grp">
+      <button type="button" class="mbtn on" id="btnInc">包含星链</button>
+      <button type="button" class="pill" id="pill" role="switch" aria-checked="false" aria-label="切换包含或排除 STARLINK 前缀"></button>
+      <button type="button" class="mbtn exc" id="btnExc">排除星链</button>
+    </div>
+  </section>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="box">
+    <div class="top-row">
+      <h2>逐日记录　3 月 5 日至 6 月 7 日</h2>
+      <div class="leg" id="leg"></div>
+    </div>
+
+    <div class="strip-box">
+      <div class="strip" id="strip" title="点击任意刻度查看该日说明"></div>
+      <div class="axis">
+        <span>03-05 起点</span>
+        <span id="axMid">全年最长连续段：95 天无一日空白</span>
+        <span>06-07 终点</span>
+      </div>
+    </div>
+
+    <div class="wk"><span>周一</span><span>周二</span><span>周三</span><span>周四</span><span>周五</span><span>周六</span><span>周日</span></div>
+    <div class="grid" id="grid"></div>
+
+    <div class="insp" id="insp" aria-live="polite"></div>
+  </section>
+
+  <footer class="notes">
+    <div><b>数据来源与统计口径：</b>来源为 CelesTrak SATCAT 目录（<code>https://celestrak.org/pub/satcat.csv</code>），筛选 <code>OBJECT_TYPE</code> 为 <code>PAY</code>（有效载荷），按 <code>DECAY_DATE</code> 日历日统计。2025 年有 343 天有记录；3 月 5 日至 6 月 7 日（95 天）共有 345 条记录，其中 204 条名称以 <code>STARLINK</code> 开头，22 天当天全部记录都为该前缀。排除场景仅在该 95 天段内排除 <code>STARLINK</code> 名称前缀，排除后仍有 73 天有记录，段内最长连续为 10 天（3 月 27 日至 4 月 5 日）。</div>
+    <div><b>编目限制与解读边界：</b>22 个“仅含 <code>STARLINK</code> 前缀”日期以外的 73 个有记录日，仅知当日存在其他名称前缀的有效载荷记录，<b>不能认为当日完全没有星链（STARLINK）记录</b>。<code>DECAY_DATE</code> 日期只反映历史编目，不是目击或落地证据，不能据此推断地面危险、责任归属、未来轨道或历史最长纪录。</div>
+    <div><b>报告声明：</b>本图所有统计结论与数字均据前期 Gemini 交付报告直接内嵌展示，未经独立复算；页面完全离线运行，不联网、不读写本地存储。</div>
+  </footer>
+</main>
+<script>
+(() => {
+  const SL = new Set('03-12,03-19,03-20,03-21,03-25,03-26,04-06,04-09,04-13,04-14,04-18,04-19,04-22,04-26,05-06,05-15,05-21,05-22,05-27,05-28,05-31,06-02'.split(','));
+  const W = ['周一','周二','周三','周四','周五','周六','周日'];
+  const M = [[3,5,31],[4,1,30],[5,1,31],[6,1,7]];
+  const days = [];
+  let idx = 0;
+  for (const [m, s, e] of M) {
+    for (let d = s; d <= e; d++) {
+      const key = `0${m}-${d < 10 ? '0' + d : d}`;
+      const sl = SL.has(key);
+      const p10 = (m === 3 && d >= 27) || (m === 4 && d <= 5);
+      days.push({ i: idx, m, d, key, sl, p10, w: W[(2 + idx) % 7], head: d === 1 || (m === 3 && d === 5) });
+      idx++;
+    }
+  }
+
+  let exc = false, sel = 7; // 默认选中 03-12（首个仅 STARLINK 前缀日）
+  const $ = id => document.getElementById(id);
+  const grid = $('grid'), strip = $('strip'), kpis = $('kpis'), leg = $('leg'), insp = $('insp');
+
+  function setMode(v) { exc = v; render(); }
+  $('btnInc').onclick = () => setMode(false);
+  $('btnExc').onclick = () => setMode(true);
+  $('pill').onclick = () => setMode(!exc);
+
+  function render() {
+    $('btnInc').classList.toggle('on', !exc);
+    $('btnExc').classList.toggle('on', exc);
+    $('pill').classList.toggle('exc', exc);
+    $('pill').setAttribute('aria-checked', String(exc));
+
+    kpis.innerHTML = !exc
+      ? `<div class="kpi"><div class="k">最长连续记录</div><div class="v cya">95 天</div><div class="s">3 月 5 日至 6 月 7 日，无一日空白</div></div>
+         <div class="kpi"><div class="k">有效载荷轨道衰减记录</div><div class="v">345 条</div><div class="s">其中 204 条以 STARLINK 开头，22 天全为该前缀</div></div>
+         <div class="kpi"><div class="k">2025 年全年有记录的天数</div><div class="v">343 天</div><div class="s">一天可有多条记录</div></div>`
+      : `<div class="kpi"><div class="k">排除后 · 段内最长连续有记录</div><div class="v amb">10 天</div><div class="s">3 月 27 日至 4 月 5 日（仅在该段内排除）</div></div>
+         <div class="kpi"><div class="k">排除后 · 段内出现空白日期</div><div class="v ros">22 天空白</div><div class="s">当天原有记录都来自星链</div></div>
+         <div class="kpi"><div class="k">排除后 · 段内仍有记录天数</div><div class="v">73 天</div><div class="s">这些日期也可能有星链记录</div></div>`;
+
+    leg.innerHTML = !exc
+      ? `<span class="lg"><i class="sw sw-a"></i>95 天中有 22 天只出现星链</span>`
+      : `<span class="lg"><i class="sw sw-p"></i>最长连续 10 天（03-27 至 04-05）</span>
+         <span class="lg"><i class="sw sw-b"></i>其他有记录的日期</span>
+         <span class="lg"><i class="sw sw-z"></i>排除后空白日期（22 天）</span>`;
+
+    $('axMid').textContent = !exc
+      ? '全年最长连续 95 天'
+      : '段内最长连续 10 天';
+
+    strip.innerHTML = '';
+    days.forEach(o => {
+      const t = document.createElement('div');
+      t.className = 'tk ' + (!exc ? (o.sl ? 'c-sl' : 'c-all') : (o.sl ? 'c-gap' : (o.p10 ? 'c-10' : 'c-oth'))) + (o.i === sel ? ' sel' : '');
+      t.onclick = () => { sel = o.i; render(); };
+      strip.appendChild(t);
+    });
+
+    grid.innerHTML = '';
+    [['03-03','段外'],['03-04','段外']].forEach(([d,b]) => {
+      grid.insertAdjacentHTML('beforeend', `<div class="pad"><span>${d}</span><span>${b}</span></div>`);
+    });
+    days.forEach(o => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      let cls = 'cell ', lbl = '';
+      if (!exc) {
+        cls += 'st-inc' + (o.sl ? ' sl' : '');
+        lbl = o.sl ? '仅星链' : '含其他';
+      } else if (o.sl) {
+        cls += 'st-gap'; lbl = '空白';
+      } else if (o.p10) {
+        cls += 'st-10'; lbl = '最长段';
+      } else {
+        cls += 'st-oth'; lbl = '有记录';
+      }
+      if (o.i === sel) cls += ' sel';
+      btn.className = cls;
+      btn.innerHTML = `<span class="d${o.head ? ' m1' : ''}">${o.key}</span><span class="b">${lbl}</span>`;
+      btn.onclick = () => { sel = o.i; render(); };
+      grid.appendChild(btn);
+    });
+    grid.insertAdjacentHTML('beforeend', `<div class="pad"><span>06-08</span><span>段外</span></div>`);
+
+    renderInsp(days[sel]);
+  }
+
+  function renderInsp(o) {
+    let bdg = '', txt = '';
+    if (!exc) {
+      if (o.sl) {
+        bdg = `<span class="bdg bdg-a">95 天连续段 · 当日全部为 STARLINK 前缀（22 天之一）</span>`;
+        txt = `包含场景下该日有 PAY 编目记录，参与构成 3 月 5 日至 6 月 7 日的 95 天连续段；但当日全部记录名称都以 STARLINK 开头，切换到排除场景后此日将变为空白。`;
+      } else {
+        bdg = `<span class="bdg bdg-c">95 天连续段 · 当日含非 STARLINK 前缀记录</span>`;
+        txt = `包含场景下该日属于 95 天连续无空白段。注：已知当日存在其他名称的 PAY 记录，但不能据此认为当日完全没有 STARLINK 前缀记录。`;
+      }
+    } else {
+      if (o.sl) {
+        bdg = `<span class="bdg bdg-r">排除后空白日期（22 天之一）</span>`;
+        txt = `当日原有 PAY 编目记录全部以 STARLINK 开头；仅在该 95 天段内排除这一前缀后，当日无剩余记录而变为空白，使原连续段在此中断。`;
+      } else if (o.p10) {
+        bdg = `<span class="bdg bdg-a">排除后段内最长连续 10 天（03-27 至 04-05）</span>`;
+        txt = `排除 STARLINK 前缀后当日仍有其他 PAY 记录，位于 3 月 27 日至 4 月 5 日这一段内最长连续 10 天区间。注：仅知当日有其他记录，不能认为原始编目中当日完全没有星链。`;
+      } else {
+        bdg = `<span class="bdg bdg-c">排除后仍有记录（73 天之一）</span>`;
+        txt = `排除 STARLINK 前缀后当日仍有其他 PAY 记录，但受前后空白日分隔，所在连续段未超过 10 天。注：仅知当日有其他记录，不能认为原始编目中当日完全没有星链。`;
+      }
+    }
+    insp.innerHTML = `<div class="insp-h"><span>已选日期：2025-${o.key}（${o.w}）</span>${bdg}</div><p>${txt}（点击任意日期方格可切换查看）</p>`;
+  }
+
+  render();
+})();
+</script>
+</body>
+</html>

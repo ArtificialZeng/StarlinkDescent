@@ -8,6 +8,19 @@
 
 ![Each symbol represents one satellite. In the first 20 days, 67 of 192 crossings involved satellites under five. In the next 20 days the figure was 277 of 414.](crossings.svg)
 
+## Payloads in the historical catalog
+
+The four studies below cover reporting windows, dates and identities. A decay date alone cannot establish where an object landed.
+
+| Study | One finding | Records |
+| --- | --- | --- |
+| [Reentry windows across UTC midnight](studies/ReentryWindows/README.md) | For 12–17 December 2026, the archive reports a spacecraft payload on each day with its time window inside one UTC date. A broader rule gives twelve days. | [1](studies/ReentryWindows/README.md#r054) |
+| [Days with a payload decay record](studies/DecayCalendar/README.md) | In 2025, 343 days had a payload decay entry. Of those, 90 had only Starlink entries. Removing Starlink left 253 days and cut the longest run from 95 to 16 days. | [7](studies/DecayCalendar/README.md#r059) |
+| [Where 671 Starlink entries fit in the satellite record](studies/PayloadHistory/README.md) | Starlink in 2025 and the entire payload catalog in 2023 each recorded 671 decay entries. The global count in 2024 was 1,085. | [4](studies/PayloadHistory/README.md#r077) |
+| [Why a satellite flown in 2024 carries a 1998 date](studies/StationDates/README.md) | Of 390 entries paired by NORAD number, 371 had readable GCAT launch years. All 371 were 13–26 years later than the 1998 CelesTrak year. Nineteen remained unresolved. | [4](studies/StationDates/README.md#r079) |
+
+[Browse all 103 records by field](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md) · Reported findings retain the limits in each study. This edition adds no independent recalculation.
+
 ## From orbital crossings to catalog dates
 
 | Study | Finding | Evidence |
