@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The halfway date · Orbital records</title>
+<style>
+:root{--paper:#f7f6f0;--ink:#102e41;--teal:#006b6b;--muted:#526976;--orange:#bd4524;--line:#bfd0cc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.57 -apple-system,BlinkMacSystemFont,Arial,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+header,main,footer{width:min(1100px,100%);margin:0 auto;padding:0 38px}
+nav,.flex,.row,.switch,.readout{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+nav{border-bottom:1px solid #839da6;padding:18px 0;font-size:14px}.brand,.num,.tag{font-size:12px;font-weight:740;letter-spacing:.12em;text-transform:uppercase}.brand{display:flex;align-items:center;gap:13px}
+.orbit{border-radius:50%;border:2px solid var(--teal);width:33px;height:17px;transform:rotate(-28deg);position:relative}.orbit:after{content:"";width:8px;height:8px;background:var(--orange);border-radius:50%;position:absolute;right:0;top:-3px}
+button,select{font:inherit;font-size:14px;color:inherit;border:1px solid #87a0a7;background:transparent;padding:8px 13px;border-radius:5px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+button:hover,select:hover{border-color:var(--orange)}.tag,.num{color:var(--orange)}
+header article{padding:34px 0 24px}
+h1,h2{font:500 clamp(40px,5.6vw,68px)/1.05 Georgia,serif;letter-spacing:-.04em;margin:12px 0 19px;text-wrap:balance}
+h2{font-size:clamp(30px,3.8vw,45px);margin:9px 0 18px}html[lang=zh-CN] h1,html[lang=zh-CN] h2{font-family:"Songti SC","PingFang SC",serif;font-weight:700;letter-spacing:0;line-height:1.19}
+p{margin:12px 0;max-width:850px}.lede{font-size:clamp(18px,2vw,21px);max-width:945px;line-height:1.5}.lede b{color:var(--orange)}.tip,footer,small{font-size:14px;color:var(--muted);line-height:1.55}
+section{padding:34px 0;border-bottom:1px solid var(--line)}
+section:first-child{padding-top:0}
+.split{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);padding-top:16px}
+.split div+div{text-align:right;color:var(--orange)}
+.split b{font:500 clamp(38px,5vw,57px)/1.05 Georgia,serif;display:block}.split small{font-weight:600}
+.strip{width:100%;display:flex;height:17px;margin:14px 0 12px;position:relative;gap:3px;background:white}.strip:after{content:"";position:absolute;left:50%;height:31px;top:-7px;border-left:2px solid var(--ink)}
+.strip i{display:block;background:var(--teal)}.strip i+i{background:var(--orange)}
+.row{margin:28px 0 3px}.row strong{font-size:16px}.switch{gap:4px}
+#bars{height:241px;width:100%;display:flex;align-items:end;border-bottom:1px solid #658794;background:repeating-linear-gradient(to top,transparent 0 59px,#dbe3df 59px 60px);position:relative;margin:27px 0 34px}
+#bars button{position:relative;flex:1;min-width:0;height:100%;padding:0;border:none;border-radius:0;display:flex;align-items:end;justify-content:center}
+#bars button:hover,#bars button:focus-visible{background:#dfebe6}
+#bars i{display:block;width:78%;background:var(--teal);min-height:0}
+#bars button.recent i{background:var(--orange)}#bars button.active i{background:#082635}
+#bars span{position:absolute;top:calc(100% + 5px);font-size:12px;color:var(--muted)}
+#bars b{font-size:12px;position:absolute;font-weight:650}#bars button:first-child span{left:0}#bars button:last-child span{right:0}
+.readout{background:#e3ece7;padding:10px 15px;font-size:15px;margin:0 0 11px;gap:5px}
+.info{padding:12px 19px;border-left:3px solid var(--orange);background:#f6ebe0;font-size:16px;margin:22px 0;max-width:880px}
+input[type=range]{width:100%;accent-color:var(--teal);cursor:pointer;margin:12px 0}
+input:focus-visible,button:focus-visible{outline:3px solid #438098;outline-offset:3px}
+.slider{padding:21px 24px;margin:24px 0;border:1px solid #b4c8c8;background:#fffefa}
+#sliderTitle{font-weight:670}#sliderData{font:500 clamp(24px,3vw,33px)/1.35 Georgia,serif;margin:14px 0 3px}
+#sliderInfo{font-size:15px;margin:4px 0}.cards{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:18px 0}
+.cards div{background:#e3ece7;padding:17px 22px}.cards b{font:500 clamp(36px,4.8vw,53px)/1.1 Georgia,serif;display:block}.cards small{display:block}
+table{width:100%;border-collapse:collapse;font-size:15px;text-align:right}
+th,td{padding:11px 12px;border-bottom:1px solid var(--line)}
+th{font-size:13px;color:var(--muted)}th:first-child,td:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:1px}tr.emph{color:var(--orange);font-weight:bold}
+a{color:var(--teal);text-underline-offset:3px}footer{padding-top:30px;padding-bottom:50px}
+@media(max-width:680px){main,header,footer{padding-left:18px;padding-right:18px}header article{padding:24px 0 15px}nav{padding:13px 0;gap:7px}.brand{font-size:11px;letter-spacing:.09em}.date{display:none}.tag{letter-spacing:.065em}.row{gap:8px}.switch{gap:4px}button,select{font-size:13px;padding:7px 9px}#bars{height:190px}#bars b{font-size:10px}#bars i{width:82%}#bars button:nth-child(14) span,#bars button:nth-child(34) span,#bars button:nth-child(54) span{display:none}#bars button:nth-child(2) span{display:none}#bars button:nth-child(4) span{display:none}#bars button:nth-last-child(-n+9):not(:last-child) span{display:none}#bars span{font-size:10px}.cards{gap:8px}.cards div{padding:12px}.slider{padding:15px}th,td{padding:8px 4px;font-size:12px}th{font-size:11px}.readout{font-size:13px}.info{padding:10px 13px}body{font-size:16px}small{font-size:13px}.split small{font-size:12px}h1{font-size:clamp(34px,8vw,46px)}}
+@media(max-width:680px){html[lang=zh-CN] h1 span{display:block}html[lang=zh-CN] h1{font-size:clamp(29px,8.6vw,42px)}}
+@media print{.switch,nav button,input{display:none}.slider,table,.cards,.row,#bars{break-inside:avoid}*{print-color-adjust:exact}}
+</style></head>
+<body><header><nav><div class="brand"><i class="orbit"></i>Orbital records</div><span class="date">SATCAT　×　GCAT　 /　 21 DEC 2026</span><button id="lang">简体中文</button></nav>
+<article><span class="tag" id="tag"></span><h1 id="title"></h1><p class="lede" id="lead"></p></article></header>
+<main>
+<section><div id="split" class="split"></div><div class="strip"><i style="flex:3669"></i><i style="flex:3728"></i></div><div class="tip" id="measure"></div>
+<div class="row"><strong id="annual"></strong><div id="view" class="switch"></div></div>
+<div id="bars" role="group" aria-label="1957–2026"></div><div class="readout" id="annualRead" aria-live="polite"></div><p class="tip" id="scope"></p></section>
+<section><span class="num" id="num1"></span><h2 id="timeH"></h2><p id="timeP"></p>
+<div class="slider"><div class="flex"><span id="sliderTitle"></span><div id="period" class="switch"></div></div>
+<div id="sliderData"></div><div id="sliderInfo"></div>
+<input type="range" min="0" value="0" id="end" aria-labelledby="sliderTitle">
+<div class="flex tip"><span>15 JUN 2026</span><span>20 DEC 2026</span></div></div>
+<p id="archive"></p><div id="release"></div><p class="info" id="lag"></p><p class="tip" id="rollnote"></p></section>
+<section><span class="num" id="num2"></span><h2 id="massH"></h2><p id="massP"></p><div class="cards" id="shares"></div><p id="uncertain"></p><p class="tip" id="massLimit"></p></section>
+<section><span class="num" id="num3"></span><h2 id="otherH"></h2><p id="otherP"></p><div id="compare"></div><p class="info" id="boundary"></p><p class="tip" id="explain"></p></section>
+</main><footer><p id="attribution"></p>
+<a href="https://celestrak.org/satcat/">CelesTrak SATCAT</a>　·　<a href="https://celestrak.org/satcat/satcat-format.php">SATCAT codes</a>　·　<a href="https://planet4589.org/space/gcat/">GCAT</a>　·　<a href="https://planet4589.org/space/gcat/web/intro/phases.html">GCAT phases</a>　·　<a href="https://planet4589.org/space/gcat/web/cat/cols.html">DryMass</a>　·　<a href="https://github.com/GautamTalksDev/dodge/releases">DODGE archive</a>　·　<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+<script>
+const data=__DATA__;
+__APP__
+</script></body></html>
