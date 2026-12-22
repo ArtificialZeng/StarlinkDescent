@@ -1,0 +1,7 @@
+date_UTC,NORAD,example,reported_UTC,plus_minus_hours,basis
+2026-12-12,45375,STARLINK-1302,,,Date in the archive note only. Window endpoints not supplied.
+2026-12-13,45705,STARLINK-1410,20:41:27,1,Time converted from UTC+1 in source note
+2026-12-14,48566,STARLINK-2214,19:36:30,1,Grid entry
+2026-12-15,48586,STARLINK-2241,06:04:23,1,Grid entry
+2026-12-16,45759,STARLINK-1493,09:22:22,1,Grid entry
+2026-12-17,45679,STARLINK-1394,06:48:35,1,Grid entry
