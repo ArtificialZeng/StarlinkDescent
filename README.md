@@ -41,6 +41,8 @@ Take **Starlink 3324** (NORAD 50814), launched on 6 January 2022. Its catalogue 
 
 An analyst quoted in [press coverage](https://morningoverview.com/spacex-is-steering-about-1000-starlink-satellites-into-a-controlled-fall-back-to-earth/) suggested that Starlink is most likely retiring its oldest V1 satellites, which lack laser links. SpaceX has not named the models. The satellites that crossed 400 km show a different mix.
 
+![Crossings by launch quarter in two 20-day periods. Satellites launched on or after 14 September 2021 made up 67 of 192 crossings, then 362 of 414.](launch-generation.svg)
+
 | Interval, 2026 | Crossed 400 km | Launched on or after 14 Sep 2021 | Share |
 | --- | ---: | ---: | ---: |
 | 10–30 November | 192 | 67 | 34.9% |
@@ -52,7 +54,7 @@ An analyst quoted in [press coverage](https://morningoverview.com/spacex-is-stee
 - The cutoff was chosen after seeing the data. No satellite in either sample was launched between 27 May and 13 September 2021.
 - Older satellites may cross 400 km at other times, so this mix does not describe everything being retired.
 
-[`python3 launch_generation.py`](launch_generation.py)
+[`python3 launch_generation.py`](launch_generation.py) · [`python3 draw_launch_generation.py`](draw_launch_generation.py) · [PNG](launch-generation.png)
 
 ## Two questions that change the interpretation
 
