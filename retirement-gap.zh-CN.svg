@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="570" viewBox="0 0 1600 570" role="img" aria-labelledby="t d" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<title id="t">仅靠老卫星，凑不齐要退役的约 1,000 颗星链</title>
+<desc id="d">2021 年 9 月 14 日之前发射、2026 年 11 月 30 日（公告前一天）仍在轨的卫星</desc>
+<rect x="0.0" y="0" width="1600.0" height="570" fill="#ffffff"/>
+<text x="60" y="70" font-size="40" fill="#191919" font-weight="700" text-anchor="start">仅靠老卫星，凑不齐要退役的约 1,000 颗星链</text>
+<text x="60" y="112" font-size="24" fill="#666666" font-weight="400" text-anchor="start">2021 年 9 月 14 日之前发射、2026 年 11 月 30 日（公告前一天）仍在轨的卫星</text>
+<text x="300" y="217" font-size="24" fill="#666666" font-weight="400" text-anchor="end">公告要退役的</text>
+<rect x="320.0" y="165" width="1200.0" height="86" fill="#d3d8de"/>
+<text x="920" y="217" font-size="28" fill="#191919" font-weight="700" text-anchor="middle">约 1,000 颗</text>
+<text x="300" y="372" font-size="24" fill="#666666" font-weight="400" text-anchor="end">仍在轨的老卫星</text>
+<rect x="320.0" y="320" width="378.6" height="86" fill="#1c5cab"/>
+<text x="510.8" y="356" font-size="21" fill="#ffffff" font-weight="400" text-anchor="middle">400 公里或以下</text>
+<text x="510.8" y="386" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">318</text>
+<rect x="701.6" y="320" width="189.0" height="86" fill="#5598e7"/>
+<text x="797.6" y="356" font-size="21" fill="#0b1f3a" font-weight="400" text-anchor="middle">400–450 公里</text>
+<text x="797.6" y="386" font-size="24" fill="#0b1f3a" font-weight="700" text-anchor="middle">160</text>
+<rect x="893.6" y="320" width="67.8" height="86" fill="#b7d3f6"/>
+<line x1="929.0" y1="408.0" x2="929.0" y2="432.0" stroke="#666666" stroke-width="1"/>
+<text x="929" y="458" font-size="21" fill="#191919" font-weight="400" text-anchor="middle">450 公里及以上：59</text>
+<text x="978.4" y="372" font-size="26" fill="#191919" font-weight="700" text-anchor="start">共 537 颗</text>
+<line x1="1124.4" y1="363.0" x2="1520.0" y2="363.0" stroke="#b42318" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="1322.2" y="346" font-size="26" fill="#b42318" font-weight="700" text-anchor="middle">至少还差约 460 颗</text>
+<text x="60" y="515" font-size="19" fill="#191919" font-weight="400" text-anchor="start">整批配备激光链路的卫星自 2021 年 9 月 14 日开始升空。发射日期不能证明激光链路正常。</text>
+<text x="60" y="545" font-size="19" fill="#666666" font-weight="400" text-anchor="start">数据：CelesTrak（经 DODGE 归档）；GCAT，J. McDowell（CC BY 4.0）。分析：github.com/ArtificialZeng/StarlinkDescent</text>
+</svg>

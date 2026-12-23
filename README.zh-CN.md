@@ -6,6 +6,8 @@
 
 **其中多数不是最老的一代。** 后一窗口的 414 颗中，**362 颗（87.4%）** 发射于 2021 年 9 月 14 日或以后，也就是[整批配备激光链路的卫星](https://spaceflightnow.com/2021/09/14/spacex-launches-first-full-batch-of-laser-equipped-starlink-satellites/)开始升空之后。[查看计数与局限](#降下来的是最老的卫星吗)
 
+**仅靠老卫星，凑不齐公告要退役的数量。** 星链 12 月 1 日宣布退役约 1,000 颗。公告前一天，2021 年 9 月 14 日之前发射的卫星只剩 **537 颗**在轨。[查看计数](#老卫星够-1000-颗吗)
+
 [中文双页报告](report.zh-CN.pdf) · [下载中文交互图](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.zh-CN.html) · [逐颗查阅 606 条穿越记录](results/crossings.csv)
 
 ![两个二十天窗口的卫星年龄构成](crossings.svg)
@@ -50,13 +52,30 @@
 | 11 月 10 日至 30 日 | 192 | 67 | 34.9% |
 | 11 月 30 日至 12 月 20 日 | 414 | 362 | **87.4%** |
 
-**它们未必属于公告所指的那一批。** 362 颗中有 **345 颗在 11 月 30 日前已下降至少 10 公里**，早于[星链 12 月 1 日的公告](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth)，可能属于另一次退役。
+**它们未必属于公告所指的那一批。** 362 颗中有 **345 颗在 11 月 30 日前已下降至少 10 公里**，早于[星链 12 月 1 日的公告](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth)，可能是这次退役较早开始的一部分，也可能属于另一次退役。
 
 - 这里用发射日期代表卫星世代。目录没有标明哪些卫星的激光链路能正常工作。
 - 分界日期是看过数据后选定的。两个样本中都没有 2021 年 5 月 27 日至 9 月 13 日之间发射的卫星。
 - 更老的卫星可能在其他时间穿过 400 公里，这一构成不代表全部退役卫星。
 
 [`python3 launch_generation.py`](launch_generation.py) · [`python3 draw_launch_generation.py`](draw_launch_generation.py) · [PNG 图片](launch-generation.zh-CN.png)
+
+## 老卫星够 1,000 颗吗？
+
+不够。2026 年 11 月 30 日，也就是公告前一天，2021 年 9 月 14 日之前发射的星链仍有 **537 颗**在轨，其中 **318 颗**已处于 400 公里或以下。即使这些卫星全部属于退役计划，约 1,000 颗中仍有约 **460 颗**只能来自更晚的发射。
+
+![公告要退役约 1,000 颗。仍在轨的老卫星共 537 颗：400 公里或以下 318 颗，400 至 450 公里 160 颗，450 公里及以上 59 颗。](retirement-gap.zh-CN.svg)
+
+**许多较新的卫星在公告前就开始下降。** 11 月 30 日之后穿过 400 公里的 362 颗较新卫星中，有 343 颗在 11 月 10 日至 16 日高度变化不超过 1 公里。到 11 月 17 日，首批 26 颗已下降至少 3 公里。到 11 月 29 日，这一数量达到 331 颗。
+
+![这 343 颗卫星的高度。中位数在 11 月 19 日前保持 471 公里，12 月 20 日降至 381 公里。](retirement-start.zh-CN.svg)
+
+- 老卫星仍可能占 1,000 颗中的一半以上。这项计数只能排除“全部是老卫星”。
+- 星链没有公布卫星编号，因此无法认定这 343 颗属于那 1,000 颗。
+- 这 343 颗是按“截至 12 月 20 日已降到 400 公里或以下”选出的，不代表所有较新的卫星。
+- 公告原文称正在指令（commanding）卫星离轨，提前开始与此并不矛盾。
+
+[`python3 retirement_count.py`](retirement_count.py) · [`python3 draw_retirement.py`](draw_retirement.py) · PNG 图片：[计数](retirement-gap.zh-CN.png)、[高度](retirement-start.zh-CN.png)
 
 ## 复算和资料
 
