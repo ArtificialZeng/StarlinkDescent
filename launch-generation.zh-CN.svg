@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<title id="t">近期降过 400 公里的星链卫星，87% 来自激光链路时代</title>
+<desc id="d">由 400 公里以上降至该高度或以下的卫星，按发射季度统计</desc>
+<rect width="1600" height="900" fill="#ffffff"/>
+<text x="60" y="70" font-size="40" fill="#191919" font-weight="700" text-anchor="start">近期降过 400 公里的星链卫星，87% 来自激光链路时代</text>
+<text x="60" y="112" font-size="24" fill="#666666" font-weight="400" text-anchor="start">由 400 公里以上降至该高度或以下的卫星，按发射季度统计</text>
+<rect x="60" y="139" width="18" height="18" rx="4" fill="#f47230"/>
+<text x="88" y="155" font-size="21" fill="#191919" font-weight="400" text-anchor="start">2021 年 9 月 14 日之前发射</text>
+<rect x="440" y="139" width="18" height="18" rx="4" fill="#257de0"/>
+<text x="468" y="155" font-size="21" fill="#191919" font-weight="400" text-anchor="start">2021 年 9 月 14 日或以后发射，整批激光卫星自此开始升空</text>
+<line x1="90" x2="1180" y1="430" y2="430" stroke="#666666"/>
+<text x="78" y="436" font-size="18" fill="#666666" font-weight="400" text-anchor="end">0</text>
+<line x1="90" x2="1180" y1="325" y2="325" stroke="#e4e4e4"/>
+<text x="78" y="331" font-size="18" fill="#666666" font-weight="400" text-anchor="end">40</text>
+<line x1="90" x2="1180" y1="220" y2="220" stroke="#e4e4e4"/>
+<text x="78" y="226" font-size="18" fill="#666666" font-weight="400" text-anchor="end">80</text>
+<path d="M98.00 430V423.50Q98.00 419.50 102.00 419.50H123.42Q127.42 419.50 127.42 423.50V430Z" fill="#f47230"/>
+<line x1="90" x2="90" y1="430" y2="438" stroke="#666666"/>
+<text x="180.833" y="458" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2020</text>
+<path d="M143.42 430V428.75Q143.42 424.75 147.42 424.75H168.83Q172.83 424.75 172.83 428.75V430Z" fill="#f47230"/>
+<path d="M188.83 430V407.75Q188.83 403.75 192.83 403.75H214.25Q218.25 403.75 218.25 407.75V430Z" fill="#f47230"/>
+<path d="M279.67 430V350.00Q279.67 346.00 283.67 346.00H305.08Q309.08 346.00 309.08 350.00V430Z" fill="#f47230"/>
+<line x1="271.667" x2="271.667" y1="430" y2="438" stroke="#666666"/>
+<text x="362.5" y="458" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2021</text>
+<path d="M325.08 430V231.88Q325.08 227.88 329.08 227.88H350.50Q354.50 227.88 354.50 231.88V430Z" fill="#f47230"/>
+<text x="339.792" y="219.875" font-size="18" fill="#191919" font-weight="400" text-anchor="middle">77</text>
+<path d="M461.33 430V426.12Q461.33 422.12 465.33 422.12H486.75Q490.75 422.12 490.75 426.12V430Z" fill="#257de0"/>
+<line x1="453.333" x2="453.333" y1="430" y2="438" stroke="#666666"/>
+<text x="544.167" y="458" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2022</text>
+<path d="M506.75 430V397.25Q506.75 393.25 510.75 393.25H532.17Q536.17 393.25 536.17 397.25V430Z" fill="#257de0"/>
+<path d="M552.17 430V329.00Q552.17 325.00 556.17 325.00H577.58Q581.58 325.00 581.58 329.00V430Z" fill="#257de0"/>
+<text x="566.875" y="317" font-size="18" fill="#191919" font-weight="400" text-anchor="middle">40</text>
+<path d="M597.58 430V428.75Q597.58 424.75 601.58 424.75H623.00Q627.00 424.75 627.00 428.75V430Z" fill="#257de0"/>
+<path d="M643.00 430V426.12Q643.00 422.12 647.00 422.12H668.42Q672.42 422.12 672.42 426.12V430Z" fill="#257de0"/>
+<line x1="635" x2="635" y1="430" y2="438" stroke="#666666"/>
+<text x="725.833" y="458" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2023</text>
+<path d="M688.42 430V430.00Q688.42 427.38 691.04 427.38H715.21Q717.83 427.38 717.83 430.00V430Z" fill="#257de0"/>
+<path d="M779.25 430V430.00Q779.25 427.38 781.88 427.38H806.04Q808.67 427.38 808.67 430.00V430Z" fill="#257de0"/>
+<path d="M824.67 430V430.00Q824.67 427.38 827.29 427.38H851.46Q854.08 427.38 854.08 430.00V430Z" fill="#257de0"/>
+<line x1="816.667" x2="816.667" y1="430" y2="438" stroke="#666666"/>
+<text x="907.5" y="458" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2024</text>
+<path d="M870.08 430V430.00Q870.08 427.38 872.71 427.38H896.87Q899.50 427.38 899.50 430.00V430Z" fill="#257de0"/>
+<line x1="998.333" x2="998.333" y1="430" y2="438" stroke="#666666"/>
+<text x="1089.17" y="458" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2025</text>
+<path d="M1051.75 430V430.00Q1051.75 427.38 1054.38 427.38H1078.54Q1081.17 427.38 1081.17 430.00V430Z" fill="#257de0"/>
+<text x="1220" y="272" font-size="21" fill="#191919" font-weight="600" text-anchor="start">2026 年 11 月 10 日至 30 日</text>
+<text x="1220" y="358" font-size="76" fill="#191919" font-weight="700" text-anchor="start">34.9%</text>
+<text x="1220" y="396" font-size="22" fill="#666666" font-weight="400" text-anchor="start">192 颗中有 67 颗属激光时代</text>
+<line x1="90" x2="1180" y1="730" y2="730" stroke="#666666"/>
+<text x="78" y="736" font-size="18" fill="#666666" font-weight="400" text-anchor="end">0</text>
+<line x1="90" x2="1180" y1="625" y2="625" stroke="#e4e4e4"/>
+<text x="78" y="631" font-size="18" fill="#666666" font-weight="400" text-anchor="end">40</text>
+<line x1="90" x2="1180" y1="520" y2="520" stroke="#e4e4e4"/>
+<text x="78" y="526" font-size="18" fill="#666666" font-weight="400" text-anchor="end">80</text>
+<line x1="90" x2="90" y1="730" y2="738" stroke="#666666"/>
+<text x="180.833" y="758" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2020</text>
+<path d="M143.42 730V730.00Q143.42 727.38 146.04 727.38H170.21Q172.83 727.38 172.83 730.00V730Z" fill="#f47230"/>
+<path d="M188.83 730V726.12Q188.83 722.12 192.83 722.12H214.25Q218.25 722.12 218.25 726.12V730Z" fill="#f47230"/>
+<path d="M279.67 730V699.88Q279.67 695.88 283.67 695.88H305.08Q309.08 695.88 309.08 699.88V730Z" fill="#f47230"/>
+<line x1="271.667" x2="271.667" y1="730" y2="738" stroke="#666666"/>
+<text x="362.5" y="758" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2021</text>
+<path d="M325.08 730V642.12Q325.08 638.12 329.08 638.12H350.50Q354.50 638.12 354.50 642.12V730Z" fill="#f47230"/>
+<text x="339.792" y="630.125" font-size="18" fill="#191919" font-weight="400" text-anchor="middle">35</text>
+<path d="M370.50 730V694.62Q370.50 690.62 374.50 690.62H395.92Q399.92 690.62 399.92 694.62V730Z" fill="#257de0"/>
+<path d="M415.92 730V550.25Q415.92 546.25 419.92 546.25H441.33Q445.33 546.25 445.33 550.25V730Z" fill="#257de0"/>
+<path d="M461.33 730V526.62Q461.33 522.62 465.33 522.62H486.75Q490.75 522.62 490.75 526.62V730Z" fill="#257de0"/>
+<text x="476.042" y="514.625" font-size="18" fill="#191919" font-weight="400" text-anchor="middle">79</text>
+<line x1="453.333" x2="453.333" y1="730" y2="738" stroke="#666666"/>
+<text x="544.167" y="758" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2022</text>
+<path d="M506.75 730V605.38Q506.75 601.38 510.75 601.38H532.17Q536.17 601.38 536.17 605.38V730Z" fill="#257de0"/>
+<path d="M552.17 730V545.00Q552.17 541.00 556.17 541.00H577.58Q581.58 541.00 581.58 545.00V730Z" fill="#257de0"/>
+<path d="M597.58 730V699.88Q597.58 695.88 601.58 695.88H623.00Q627.00 695.88 627.00 699.88V730Z" fill="#257de0"/>
+<path d="M643.00 730V723.50Q643.00 719.50 647.00 719.50H668.42Q672.42 719.50 672.42 723.50V730Z" fill="#257de0"/>
+<line x1="635" x2="635" y1="730" y2="738" stroke="#666666"/>
+<text x="725.833" y="758" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2023</text>
+<path d="M688.42 730V715.62Q688.42 711.62 692.42 711.62H713.83Q717.83 711.62 717.83 715.62V730Z" fill="#257de0"/>
+<path d="M733.83 730V697.25Q733.83 693.25 737.83 693.25H759.25Q763.25 693.25 763.25 697.25V730Z" fill="#257de0"/>
+<path d="M779.25 730V707.75Q779.25 703.75 783.25 703.75H804.67Q808.67 703.75 808.67 707.75V730Z" fill="#257de0"/>
+<path d="M824.67 730V715.62Q824.67 711.62 828.67 711.62H850.08Q854.08 711.62 854.08 715.62V730Z" fill="#257de0"/>
+<line x1="816.667" x2="816.667" y1="730" y2="738" stroke="#666666"/>
+<text x="907.5" y="758" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2024</text>
+<path d="M870.08 730V707.75Q870.08 703.75 874.08 703.75H895.50Q899.50 703.75 899.50 707.75V730Z" fill="#257de0"/>
+<path d="M915.50 730V723.50Q915.50 719.50 919.50 719.50H940.92Q944.92 719.50 944.92 723.50V730Z" fill="#257de0"/>
+<path d="M960.92 730V723.50Q960.92 719.50 964.92 719.50H986.33Q990.33 719.50 990.33 723.50V730Z" fill="#257de0"/>
+<path d="M1006.33 730V728.75Q1006.33 724.75 1010.33 724.75H1031.75Q1035.75 724.75 1035.75 728.75V730Z" fill="#257de0"/>
+<line x1="998.333" x2="998.333" y1="730" y2="738" stroke="#666666"/>
+<text x="1089.17" y="758" font-size="19" fill="#666666" font-weight="400" text-anchor="middle">2025</text>
+<path d="M1051.75 730V730.00Q1051.75 727.38 1054.38 727.38H1078.54Q1081.17 727.38 1081.17 730.00V730Z" fill="#257de0"/>
+<path d="M1142.58 730V730.00Q1142.58 727.38 1145.21 727.38H1169.38Q1172.00 727.38 1172.00 730.00V730Z" fill="#257de0"/>
+<text x="1220" y="572" font-size="21" fill="#191919" font-weight="600" text-anchor="start">2026 年 11 月 30 日至 12 月 20 日</text>
+<text x="1220" y="658" font-size="76" fill="#191919" font-weight="700" text-anchor="start">87.4%</text>
+<text x="1220" y="696" font-size="22" fill="#666666" font-weight="400" text-anchor="start">414 颗中有 362 颗属激光时代</text>
+<text x="60" y="806" font-size="19" fill="#191919" font-weight="400" text-anchor="start">362 颗中有 345 颗在 11 月 30 日前已下降至少 10 公里，早于星链 12 月 1 日的离轨公告，可能属于另一次退役。</text>
+<text x="60" y="836" font-size="19" fill="#666666" font-weight="400" text-anchor="start">发射日期只代表卫星世代，不能证明激光链路正常。越过 400 公里不等于故障或重返大气层。</text>
+<text x="60" y="866" font-size="19" fill="#666666" font-weight="400" text-anchor="start">数据：CelesTrak（经 DODGE 归档）；GCAT，J. McDowell（CC BY 4.0）。分析：github.com/ArtificialZeng/StarlinkDescent</text>
+</svg>

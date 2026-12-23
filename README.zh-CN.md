@@ -43,6 +43,8 @@
 
 [媒体报道](https://morningoverview.com/spacex-is-steering-about-1000-starlink-satellites-into-a-controlled-fall-back-to-earth/)引述的分析师认为，星链最可能退役的是没有激光链路的最老一批 V1 卫星。SpaceX 没有公布型号。穿过 400 公里线的卫星呈现出不同的构成。
 
+![两个二十天时段内按发射季度统计的穿越数量。2021 年 9 月 14 日或以后发射的卫星先占 192 颗中的 67 颗，后占 414 颗中的 362 颗。](launch-generation.zh-CN.svg)
+
 | 2026 年时段 | 穿越 400 公里 | 2021 年 9 月 14 日或以后发射 | 占比 |
 | --- | ---: | ---: | ---: |
 | 11 月 10 日至 30 日 | 192 | 67 | 34.9% |
@@ -54,7 +56,7 @@
 - 分界日期是看过数据后选定的。两个样本中都没有 2021 年 5 月 27 日至 9 月 13 日之间发射的卫星。
 - 更老的卫星可能在其他时间穿过 400 公里，这一构成不代表全部退役卫星。
 
-[`python3 launch_generation.py`](launch_generation.py)
+[`python3 launch_generation.py`](launch_generation.py) · [`python3 draw_launch_generation.py`](draw_launch_generation.py) · [PNG 图片](launch-generation.zh-CN.png)
 
 ## 复算和资料
 
