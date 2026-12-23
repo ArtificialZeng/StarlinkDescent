@@ -4,6 +4,8 @@
 
 **Two in three Starlinks descending through 400 km were under five years old.** Between 30 November and 20 December 2026, 277 of the 414 satellites that crossed that line had been in orbit for less than five years. In the previous 20 days, 67 of 192 were that young. Their share rose from **34.9% to 66.9%**.
 
+**Most were not from the oldest generation.** In the later period, **362 of 414 (87.4%)** were launched on or after 14 September 2021, when [full batches with laser links](https://spaceflightnow.com/2021/09/14/spacex-launches-first-full-batch-of-laser-equipped-starlink-satellites/) began. [See the count and its limits](#are-these-the-oldest-satellites).
+
 [Read the two-page PDF](report.pdf) · [Download the interactive report](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.html) · [Read the article](press-en.md) · [Inspect all 606 crossings](results/crossings.csv)
 
 ![Each symbol represents one satellite. In the first 20 days, 67 of 192 crossings involved satellites under five. In the next 20 days the figure was 277 of 414.](crossings.svg)
@@ -34,6 +36,23 @@ The catalog study covers Earth payloads across operators. A recorded decay date 
 On [1 December](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth), Starlink said it was directing about 1,000 satellites into controlled deorbit. Of the 414 that crossed 400 km in the later period, **396 had already dropped at least 10 km** between 10 and 30 November. The public statement did not list satellite IDs. Crossing 400 km cannot establish reentry, failure, or participation in that programme.
 
 Take **Starlink 3324** (NORAD 50814), launched on 6 January 2022. Its catalogue altitude was 471 km on 10 November, 443 km on 30 November and 383.5 km on 20 December. To trace it, save [report.html](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.html), open the file in a browser and choose STARLINK-3324 in the second chart. The charts, sliders and CSV export work offline.
+
+## Are these the oldest satellites?
+
+An analyst quoted in [press coverage](https://morningoverview.com/spacex-is-steering-about-1000-starlink-satellites-into-a-controlled-fall-back-to-earth/) suggested that Starlink is most likely retiring its oldest V1 satellites, which lack laser links. SpaceX has not named the models. The satellites that crossed 400 km show a different mix.
+
+| Interval, 2026 | Crossed 400 km | Launched on or after 14 Sep 2021 | Share |
+| --- | ---: | ---: | ---: |
+| 10–30 November | 192 | 67 | 34.9% |
+| 30 November–20 December | 414 | 362 | **87.4%** |
+
+**These may not be the satellites in the announcement.** Of the 362, **345 had already dropped at least 10 km** by 30 November, before [Starlink's 1 December notice](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth). They could belong to a separate retirement.
+
+- Launch date stands in for generation. The catalogue does not show which satellites carry working laser links.
+- The cutoff was chosen after seeing the data. No satellite in either sample was launched between 27 May and 13 September 2021.
+- Older satellites may cross 400 km at other times, so this mix does not describe everything being retired.
+
+[`python3 launch_generation.py`](launch_generation.py)
 
 ## Two questions that change the interpretation
 
