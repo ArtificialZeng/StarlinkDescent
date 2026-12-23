@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="570" viewBox="0 0 1600 570" role="img" aria-labelledby="t d" font-family="Inter, 'Helvetica Neue', Arial, sans-serif">
+<title id="t">The older Starlinks cannot account for all of the ~1,000 being retired</title>
+<desc id="d">Satellites launched before 14 Sep 2021 and still in orbit on 30 November 2026, the day before the notice</desc>
+<rect x="0.0" y="0" width="1600.0" height="570" fill="#ffffff"/>
+<text x="60" y="70" font-size="40" fill="#191919" font-weight="700" text-anchor="start">The older Starlinks cannot account for all of the ~1,000 being retired</text>
+<text x="60" y="112" font-size="24" fill="#666666" font-weight="400" text-anchor="start">Satellites launched before 14 Sep 2021 and still in orbit on 30 November 2026, the day before the notice</text>
+<text x="300" y="217" font-size="24" fill="#666666" font-weight="400" text-anchor="end">To be retired</text>
+<rect x="320.0" y="165" width="1200.0" height="86" fill="#d3d8de"/>
+<text x="920" y="217" font-size="28" fill="#191919" font-weight="700" text-anchor="middle">about 1,000</text>
+<text x="300" y="372" font-size="24" fill="#666666" font-weight="400" text-anchor="end">Older, in orbit</text>
+<rect x="320.0" y="320" width="378.6" height="86" fill="#1c5cab"/>
+<text x="510.8" y="356" font-size="21" fill="#ffffff" font-weight="400" text-anchor="middle">at or below 400 km</text>
+<text x="510.8" y="386" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">318</text>
+<rect x="701.6" y="320" width="189.0" height="86" fill="#5598e7"/>
+<text x="797.6" y="356" font-size="21" fill="#0b1f3a" font-weight="400" text-anchor="middle">400–450 km</text>
+<text x="797.6" y="386" font-size="24" fill="#0b1f3a" font-weight="700" text-anchor="middle">160</text>
+<rect x="893.6" y="320" width="67.8" height="86" fill="#b7d3f6"/>
+<line x1="929.0" y1="408.0" x2="929.0" y2="432.0" stroke="#666666" stroke-width="1"/>
+<text x="929" y="458" font-size="21" fill="#191919" font-weight="400" text-anchor="middle">450 km or above: 59</text>
+<text x="978.4" y="372" font-size="26" fill="#191919" font-weight="700" text-anchor="start">537 in total</text>
+<line x1="1124.4" y1="363.0" x2="1520.0" y2="363.0" stroke="#b42318" stroke-width="3" stroke-dasharray="14 10"/>
+<text x="1322.2" y="346" font-size="26" fill="#b42318" font-weight="700" text-anchor="middle">about 460 short</text>
+<text x="60" y="515" font-size="19" fill="#191919" font-weight="400" text-anchor="start">14 Sep 2021 is when full laser-equipped batches began. Launch date does not confirm working laser links.</text>
+<text x="60" y="545" font-size="19" fill="#666666" font-weight="400" text-anchor="start">Data: CelesTrak via DODGE; GCAT, J. McDowell (CC BY 4.0). Analysis: github.com/ArtificialZeng/StarlinkDescent</text>
+</svg>

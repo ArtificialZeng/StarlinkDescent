@@ -6,6 +6,8 @@
 
 **Most were not from the oldest generation.** In the later period, **362 of 414 (87.4%)** were launched on or after 14 September 2021, when [full batches with laser links](https://spaceflightnow.com/2021/09/14/spacex-launches-first-full-batch-of-laser-equipped-starlink-satellites/) began. [See the count and its limits](#are-these-the-oldest-satellites).
 
+**The older satellites cannot fill the announced retirement.** Starlink said on 1 December that it was retiring about 1,000. Only **537** launched before 14 September 2021 were still in orbit the day before. [See the count](#can-older-satellites-account-for-all-1000).
+
 [Read the two-page PDF](report.pdf) · [Download the interactive report](https://github.com/ArtificialZeng/StarlinkDescent/raw/refs/heads/main/report.html) · [Read the article](press-en.md) · [Inspect all 606 crossings](results/crossings.csv)
 
 ![Each symbol represents one satellite. In the first 20 days, 67 of 192 crossings involved satellites under five. In the next 20 days the figure was 277 of 414.](crossings.svg)
@@ -48,13 +50,30 @@ An analyst quoted in [press coverage](https://morningoverview.com/spacex-is-stee
 | 10–30 November | 192 | 67 | 34.9% |
 | 30 November–20 December | 414 | 362 | **87.4%** |
 
-**These may not be the satellites in the announcement.** Of the 362, **345 had already dropped at least 10 km** by 30 November, before [Starlink's 1 December notice](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth). They could belong to a separate retirement.
+**These may not be the satellites in the announcement.** Of the 362, **345 had already dropped at least 10 km** by 30 November, before [Starlink's 1 December notice](https://www.space.com/space-exploration/satellites/spacex-is-bringing-1-000-of-its-starlink-satellites-back-down-to-earth). They could be an early part of that retirement or a separate one.
 
 - Launch date stands in for generation. The catalogue does not show which satellites carry working laser links.
 - The cutoff was chosen after seeing the data. No satellite in either sample was launched between 27 May and 13 September 2021.
 - Older satellites may cross 400 km at other times, so this mix does not describe everything being retired.
 
 [`python3 launch_generation.py`](launch_generation.py) · [`python3 draw_launch_generation.py`](draw_launch_generation.py) · [PNG](launch-generation.png)
+
+## Can older satellites account for all 1,000?
+
+No. On 30 November 2026, the day before the notice, **537** Starlinks launched before 14 September 2021 were still in orbit. Of those, **318** were already at or below 400 km. Even if every one belonged to the programme, about **460** of the roughly 1,000 would have to come from later launches.
+
+![About 1,000 satellites are to be retired. Older satellites in orbit total 537: 318 at or below 400 km, 160 between 400 and 450 km, and 59 at 450 km or above.](retirement-gap.svg)
+
+**Many newer satellites started down before the notice.** Of the 362 newer satellites that crossed 400 km after 30 November, 343 held their height to within 1 km from 10 to 16 November. The first 26 had fallen at least 3 km by 17 November, and 331 had done so by 29 November.
+
+![Heights of the 343 satellites. The median holds at 471 km until 19 November, then falls to 381 km by 20 December.](retirement-start.svg)
+
+- Older satellites could still make up more than half of the 1,000. The count rules out all of them being older.
+- Starlink has not published satellite IDs, so nothing here shows that the 343 belong to the 1,000.
+- The 343 were selected because they reached 400 km or below by 20 December. They do not represent every newer satellite.
+- The notice said Starlink was "commanding" the satellites down. An earlier start does not contradict it.
+
+[`python3 retirement_count.py`](retirement_count.py) · [`python3 draw_retirement.py`](draw_retirement.py) · PNG: [count](retirement-gap.png), [heights](retirement-start.png)
 
 ## Two questions that change the interpretation
 

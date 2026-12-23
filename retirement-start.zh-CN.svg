@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="810" viewBox="0 0 1600 810" role="img" aria-labelledby="t d" font-family="'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+<title id="t">公告发布之前，这批较新的星链大多已开始下降</title>
+<desc id="d">343 颗卫星的高度（公里）。均发射于 2021 年 9 月 14 日或以后，11 月 10 日至 16 日高度基本不变</desc>
+<rect x="0.0" y="0" width="1600.0" height="810" fill="#ffffff"/>
+<text x="60" y="70" font-size="40" fill="#191919" font-weight="700" text-anchor="start">公告发布之前，这批较新的星链大多已开始下降</text>
+<text x="60" y="112" font-size="24" fill="#666666" font-weight="400" text-anchor="start">343 颗卫星的高度（公里）。均发射于 2021 年 9 月 14 日或以后，11 月 10 日至 16 日高度基本不变</text>
+<line x1="120.0" y1="670.0" x2="1520.0" y2="670.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="106" y="677" font-size="20" fill="#666666" font-weight="400" text-anchor="end">340</text>
+<line x1="120.0" y1="555.0" x2="1520.0" y2="555.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="106" y="562" font-size="20" fill="#666666" font-weight="400" text-anchor="end">380</text>
+<line x1="120.0" y1="497.5" x2="1520.0" y2="497.5" stroke="#666666" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="106" y="504.5" font-size="20" fill="#666666" font-weight="400" text-anchor="end">400</text>
+<line x1="120.0" y1="440.0" x2="1520.0" y2="440.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="106" y="447" font-size="20" fill="#666666" font-weight="400" text-anchor="end">420</text>
+<line x1="120.0" y1="325.0" x2="1520.0" y2="325.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="106" y="332" font-size="20" fill="#666666" font-weight="400" text-anchor="end">460</text>
+<line x1="120.0" y1="210.0" x2="1520.0" y2="210.0" stroke="#e4e4e4" stroke-width="1"/>
+<text x="106" y="217" font-size="20" fill="#666666" font-weight="400" text-anchor="end">500</text>
+<text x="120" y="706" font-size="20" fill="#666666" font-weight="400" text-anchor="middle">11/10</text>
+<text x="365" y="706" font-size="20" fill="#666666" font-weight="400" text-anchor="middle">11/17</text>
+<text x="610" y="706" font-size="20" fill="#666666" font-weight="400" text-anchor="middle">11/24</text>
+<text x="855" y="706" font-size="20" fill="#666666" font-weight="400" text-anchor="middle">12/1</text>
+<text x="1100" y="706" font-size="20" fill="#666666" font-weight="400" text-anchor="middle">12/8</text>
+<text x="1345" y="706" font-size="20" fill="#666666" font-weight="400" text-anchor="middle">12/15</text>
+<path d="M120.0 258.9L155.0 258.9L190.0 258.9L225.0 258.9L260.0 258.9L295.0 258.9L330.0 258.9L365.0 258.9L400.0 258.9L435.0 258.9L470.0 258.9L505.0 258.9L540.0 258.9L575.0 258.9L610.0 258.9L645.0 258.9L680.0 264.6L715.0 293.4L750.0 296.8L785.0 322.1L820.0 325.6L855.0 345.1L855.0 448.1L820.0 433.7L785.0 430.2L750.0 419.9L715.0 411.2L680.0 401.2L645.0 384.8L610.0 377.6L575.0 369.6L540.0 360.9L505.0 348.0L470.0 341.7L435.0 326.4L400.0 326.4L365.0 321.6L330.0 317.2L295.0 317.2L260.0 316.4L225.0 316.4L190.0 316.4L155.0 316.4L120.0 316.4Z" fill="#cde2fb"/>
+<path d="M120.0 293.4L155.0 293.4L190.0 293.4L225.0 293.4L260.0 293.4L295.0 293.4L330.0 293.4L365.0 293.4L400.0 293.4L435.0 293.4L470.0 296.2L505.0 302.0L540.0 316.4L575.0 317.8L610.0 323.6L645.0 327.9L680.0 342.2L715.0 353.8L750.0 363.8L785.0 373.9L820.0 375.3L855.0 392.6" fill="none" stroke="#1c5cab" stroke-width="4"/>
+<path d="M960.0 374.4L995.0 385.4L1030.0 394.0L1065.0 394.0L1100.0 411.2L1135.0 421.9L1170.0 431.4L1205.0 442.9L1240.0 451.5L1275.0 451.5L1310.0 468.8L1345.0 477.9L1380.0 488.9L1415.0 498.1L1450.0 506.1L1485.0 511.9L1520.0 511.9L1520.0 648.7L1485.0 648.7L1450.0 641.0L1415.0 624.0L1380.0 612.5L1345.0 599.6L1310.0 588.9L1275.0 566.5L1240.0 566.5L1205.0 554.4L1170.0 540.6L1135.0 530.6L1100.0 519.1L1065.0 497.5L1030.0 497.5L995.0 486.0L960.0 477.4Z" fill="#cde2fb"/>
+<path d="M960.0 421.3L995.0 432.8L1030.0 445.8L1065.0 445.8L1100.0 465.9L1135.0 474.5L1170.0 486.0L1205.0 494.6L1240.0 503.2L1275.0 503.2L1310.0 521.9L1345.0 530.6L1380.0 537.8L1415.0 543.5L1450.0 549.2L1485.0 552.1L1520.0 552.1" fill="none" stroke="#1c5cab" stroke-width="4"/>
+<line x1="365.0" y1="170.0" x2="365.0" y2="670.0" stroke="#b42318" stroke-width="2"/>
+<text x="353" y="190" font-size="22" fill="#b42318" font-weight="700" text-anchor="end">11 月 17 日</text>
+<text x="353" y="217" font-size="22" fill="#b42318" font-weight="400" text-anchor="end">首批开始下降</text>
+<line x1="855.0" y1="170.0" x2="855.0" y2="670.0" stroke="#b42318" stroke-width="2"/>
+<text x="867" y="190" font-size="22" fill="#b42318" font-weight="700" text-anchor="start">12 月 1 日</text>
+<text x="867" y="217" font-size="22" fill="#b42318" font-weight="400" text-anchor="start">星链公告</text>
+<text x="140" y="284.75" font-size="22" fill="#1c5cab" font-weight="700" text-anchor="start">中位数</text>
+<text x="1135" y="399.75" font-size="21" fill="#666666" font-weight="400" text-anchor="start">中间 80%</text>
+<text x="60" y="755" font-size="19" fill="#191919" font-weight="400" text-anchor="start">这 343 颗按“截至 12 月 20 日已降到 400 公里或以下”选出。12 月 2 日至 3 日没有快照。</text>
+<text x="60" y="785" font-size="19" fill="#666666" font-weight="400" text-anchor="start">数据：CelesTrak（经 DODGE 归档）；GCAT，J. McDowell（CC BY 4.0）。分析：github.com/ArtificialZeng/StarlinkDescent</text>
+</svg>
