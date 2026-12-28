@@ -2,6 +2,18 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [研究目录](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 公开数据研究记录
+
+**1 个专题 · 2 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-starlinkdescent)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [载荷处置、活跃质量与数量](studies/OrbitalIndicators/README.zh-CN.md) | 欧洲航天局 2026 年两版报告中，特定低轨载荷五年处置成功率的十年区间上限从 65% 改为 35%。 | [222](studies/OrbitalIndicators/README.zh-CN.md#r222) · [235](studies/OrbitalIndicators/README.zh-CN.md#r235) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
+## 星链卫星下穿 400 千米高度
+
 **向下穿过 400 公里线的星链卫星中，升空未满五年的占比从 34.9% 升至 66.9%。** 2026 年 11 月 30 日至 12 月 20 日，共有 414 颗卫星由 400 公里以上降至该高度或以下，其中 277 颗升空未满五年。前一个二十天窗口中，192 颗里有 67 颗未满五年。
 
 **其中多数不是最老的一代。** 后一窗口的 414 颗中，**362 颗（87.4%）** 发射于 2021 年 9 月 14 日或以后，也就是[整批配备激光链路的卫星](https://spaceflightnow.com/2021/09/14/spacex-launches-first-full-batch-of-laser-equipped-starlink-satellites/)开始升空之后。[查看计数与局限](#降下来的是最老的卫星吗)
