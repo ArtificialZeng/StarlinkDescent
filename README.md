@@ -2,6 +2,18 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng)
 
+## Public data notes
+
+**1 study · 2 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-starlinkdescent)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [Payload disposal, active mass and object counts](studies/OrbitalIndicators/README.md) | The European Space Agency revised the range of annual success rates for clearing low Earth orbit within five years of mission end. Its May 2026 report put the highest annual rate in the decade at 65%. The September edition puts it at 35%. | [222](studies/OrbitalIndicators/README.md#r222) · [235](studies/OrbitalIndicators/README.md#r235) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
+## Starlink descent through 400 km
+
 **Two in three Starlinks descending through 400 km were under five years old.** Between 30 November and 20 December 2026, 277 of the 414 satellites that crossed that line had been in orbit for less than five years. In the previous 20 days, 67 of 192 were that young. Their share rose from **34.9% to 66.9%**.
 
 **Most were not from the oldest generation.** In the later period, **362 of 414 (87.4%)** were launched on or after 14 September 2021, when [full batches with laser links](https://spaceflightnow.com/2021/09/14/spacex-launches-first-full-batch-of-laser-equipped-starlink-satellites/) began. [See the count and its limits](#are-these-the-oldest-satellites).
